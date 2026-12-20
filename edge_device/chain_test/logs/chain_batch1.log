@@ -1,0 +1,89 @@
+﻿I (123) esp_image: segment 1: paddr=0003a178 vaddr=3fc95000 sizeam: BurstType    : 0x01 (Hybrid Wrap)
+I (319) octaESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x2a (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4004883b
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1710
+load:0x403c8700,len:0xec0
+load:0x403cb700,len:0x31d4
+entry 0x403c8944
+I (24) boot: ESP-IDF 5.5.0 2nd stage bootloader
+I (24) boot: compile time Nov 29 2026 10:52:05
+I (25) boot: Multicore bootloader
+I (25) boot: chip revision: v0.2
+I (27) boot: efuse block revision: v1.4
+I (31) qio_mode: Enabling QIO for flash chip MXIC
+I (36) boot.esp32s3: Boot SPI Speed : 80MHz
+I (39) boot.esp32s3: SPI Mode       : QIO
+I (43) boot.esp32s3: SPI Flash Size : 16MB
+I (47) boot: Enabling RNG early entropy source...
+I (51) boot: Partition Table:
+I (54) boot: ## Label            Usage          Type ST Offset   Length
+I (60) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (67) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (73) boot:  2 factory          factory app      00 00 00010000 00400000
+I (80) boot:  3 models           Unknown data     01 82 00410000 00800000
+I (86) boot: End of partition table
+I (90) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=2a150h (172368) map
+I (123) esp_image: segment 1: paddr=0003a178 vaddr=3fc95000 size=03234h ( 12852) load
+I (125) esp_image: segment 2: paddr=0003d3b4 vaddr=40374000 size=02c64h ( 11364) load
+I (129) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=d7490h (881808) map
+I (265) esp_image: segment 4: paddr=001174b8 vaddr=40376c64 size=0e2d8h ( 58072) load
+I (276) esp_image: segment 5: paddr=00125798 vaddr=600fe000 size=00020h (    32) load
+I (284) boot: Loaded app from partition at offset 0x10000
+I (284) boot: Disabling RNG early entropy source...
+I (295) octal_psram: vendor id    : 0x0d (AP)
+I (295) octal_psram: dev id       : 0x02 (generation 3)
+I (295) octal_psram: density      : 0x03 (64 Mbit)
+I (297) octal_psram: good-die     : 0x01 (Pass)
+I (301) octal_psram: Latency      : 0x01 (Fixed)
+I (306) octal_psram: VCC          : 0x01 (3V)
+I (310) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (315) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (319) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (324) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (329) octal_psram: DriveStrength: 0x00 (1/1)
+I (334) MSPI Timing: PSRAM timing tuning index: 5
+I (338) esp_psram: Found 8MB PSRAM device
+I (342) esp_psram: Speed: 80MHz
+I (344) cpu_start: Multicore app
+I (760) esp_psram: SPI SRAM memory test OK
+I (769) cpu_start: Pro cpu start user code
+I (769) cpu_start: cpu freq: 240000000 Hz
+I (769) app_init: Application information:
+I (770) app_init: Project name:     chain_test
+I (773) app_init: App version:      1.0
+I (777) app_init: Compile time:     Nov 29 2026 10:49:05
+I (782) app_init: ELF file SHA256:  ee8d8879a...
+I (786) app_init: ESP-IDF:          5.5.0
+I (790) efuse_init: Min chip rev:     v0.0
+I (794) efuse_init: Max chip rev:     v0.99 
+I (798) efuse_init: Chip rev:         v0.2
+I (802) heap_init: Initializing. RAM available for dynamic allocation:
+I (808) heap_init: At 3FCBEDB8 len 0002A958 (170 KiB): RAM
+I (813) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (818) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (823) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM
+I (829) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (836) spi_flash: detected chip: mxic
+I (839) spi_flash: flash io: qio
+I (842) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (848) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (855) main_task: Started on CPU0
+I (865) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (865) main_task: Calling app_main()
+I (2525) chain_test: da nap RetinaFace va MobileFaceNet: noi bo trong 128 KB, PSRAM trong 5395 KB
+I (2525) chain_test: mf input exp=-7, emb size=128 exp=-8
+CHAIN,100,1,0.9988,430,405,a4c17f06,0x1.675b6ep+7,0x1.a4c922p+6,0x1.c37ffep+7,0x1.861248p+6,0x1.956db6p+7,0x1.0076dap+7,0x1.7fedb6p+7,0x1.286494p+7,0x1.ccb6dcp+7,0x1.1c1b6ep+7,E,-24,-39,46,32,-27,47,8,76,-29,62,-30,40,6,-27,-91,41,-26,4,32,-23,31,-28,2,29,-10,-36,-9,4,-5,3,-14,38,-89,-66,28,-17,-30,-12,26,45,1,-53,-10,-91,19,1,15,29,18,-124,-66,97,-60,34,8,4,7,-16,41,-3,-19,14,14,83,8,56,-12,-41,59,13,27,11,7,0,21,-36,24,-22,24,-28,-26,-9,-22,22,8,-13,-51,80,8,7,-85,-41,-58,-18,56,-10,26,-9,-52,-10,3,-7,-17,-2,36,8,22,39,-12,78,72,7,-5,12,3,54,34,24,-57,-21,-23,25,61,-6,-25,15,-40,-73,T,677.9,5.02,13.76,895.2
+CHAIN,101,1,0.9992,333,500,0b8680a6,0x1.15adb6p+7,0x1.9e4922p+7,0x1.c83ffep+7,0x1.ac9246p+7,0x1.728924p+7,0x1.0f6db4p+8,0x1.1cd248p+7,0x1.3a4922p+8,0x1.a48922p+7,0x1.3ddb6cp+8,E,60,-73,13,-7,57,2,16,59,-99,14,-43,24,-2,-53,-37,4,-67,-50,-28,-22,58,-5,15,-8,-38,-76,12,-42,111,24,-34,3,-19,-20,14,-19,-86,-43,-6,-18,6,5,38,79,50,54,26,-30,-40,15,43,-36,-49,41,102,36,-19,20,-79,87,-24,-82,-35,-7,-68,52,-52,-34,26,48,56,39,-31,16,47,79,0,24,55,25,-29,46,64,39,20,26,35,1,-52,-15,-8,-29,0,6,63,33,-71,-15,-26,-25,-1,10,-4,36,-19,-4,60,37,-16,-22,40,-37,-12,4,-61,44,65,-27,34,12,17,-11,-9,0,9,62,45,-73,T,678.1,5.17,16.12,903.3
+CHAIN,102,1,0.9957,500,333,18724d73,0x1.2f9248p+7,0x1.dcc92p+6,0x1.8c6db6p+7,0x1.d5a48cp+6,0x1.652492p+7,0x1.206492p+7,0x1.3a4922p+7,0x1.4ed248p+7,0x1.88db6cp+7,0x1.4ed248p+7,E,44,-33,35,43,31,26,5,51,-57,46,-9,61,-11,-46,3,-20,-3,-10,40,-3,26,43,21,56,41,-37,-17,6,-18,-14,13,-16,-28,-63,-18,-28,-1,-10,48,-32,34,58,-59,-16,6,-8,-47,-53,-44,-6,3,56,-32,-35,6,-44,-20,7,45,-49,-2,-27,51,5,24,94,-7,-49,46,44,15,18,25,77,-9,42,-59,-53,-42,-7,22,24,-59,19,-30,25,-30,114,31,-5,3,-87,-2,9,81,-26,-3,-35,5,11,35,9,10,-12,23,-35,-42,7,-29,28,0,-59,35,-6,5,-9,47,-26,24,-26,39,68,37,-19,-12,2,-19,-72,T,678.1,5.02,13.81,903.3
+CHAIN,103,1,0.9997,150,200,abc7f25b,0x1.ac924ap+5,0x1.7edb6cp+6,0x1.764922p+6,0x1.7edb6cp+6,0x1.1adb6cp+6,0x1.f12492p+6,0x1.b7fffcp+5,0x1.18p+7,0x1.65249p+6,0x1.1adb6cp+7,E,-31,-20,-13,50,-11,11,18,56,-47,34,-49,-79,-62,8,127,-40,-57,74,70,93,8,-11,127,-64,-1,6,19,-54,-38,28,9,-87,9,-66,127,86,25,-1,13,-37,10,22,100,-17,91,-12,-14,13,-114,-58,92,56,-10,-11,10,-44,-41,-40,-10,6,-4,-4,-45,-7,-15,-6,-44,-50,46,13,-15,25,-34,20,55,-29,-3,79,4,-45,-33,-101,-12,-7,93,-8,-9,28,48,70,73,48,-7,65,27,-34,31,39,-77,-52,-37,-54,34,-3,-123,-40,-56,-82,41,30,-14,-32,97,25,30,108,39,-46,-26,33,-53,127,27,77,-14,-27,6,-39,T,678.1,5.17,13.73,903.4
+CHAIN,104,1,0.9954,270,400,c304ec4f,0x1.349248p+6,0x1.3d2492p+7,0x1.0f6db6p+7,0x1.3d2492p+7,0x1.9b6db6p+6,0x1.8a4924p+7,0x1.51249p+6,0x1.b24922p+7,0x1.0c9248p+7,0x1.b24922p+7,E,1,-24,29,-32,-6,-18,0,29,45,-8,-14,16,1,-29,8,-35,-37,-51,35,-21,49,-26,26,17,17,-86,19,8,-10,10,6,-4,-59,-42,-7,-5,17,-15,54,0,-22,-17,-37,-10,-50,-37,38,37,-36,-63,85,17,-23,-34,8,57,-59,12,3,38,49,28,-14,51,58,51,-36,-42,60,21,-54,11,2,-2,-12,-36,7,17,1,25,30,-4,-4,42,61,77,3,31,34,-30,6,-27,-16,34,31,5,-14,-28,-8,13,7,-54,4,27,26,46,-7,25,52,-36,44,-8,29,73,-50,32,2,-31,-11,59,-22,39,4,-44,-53,-6,9,-24,T,678.1,5.12,14.18,903.3
+CHAIN,105,1,0.9997,289,314,048df691,0x1.baf6dap+6,0x1.239248p+7,0x1.688a1p+7,0x1.ff5f14p+6,0x1.32b5f2p+7,0x1.5de2bep+7,0x1.0a56dcp+7,0x1.b31d4p+7,0x1.83742p+7,0x1.93b6dcp+7,E,56,88,6,-4,40,9,-41,84,-16,49,0,-27,4,-70,-55,47,-24,-128,-28,-81,22,-2,6,-53,3,-37,32,-72,2,-19,37,23,-42,-25,-31,77,-29,2,-35,-59,-98,-16,-25,28,83,-40,16,58,-19,-29,2,57,26,21,-14,-17,13,-82,-34,-16,46,-23,8,-20,34,-2,34,-29,41,-2,-82,32,-26,-58,-11,-60,-5,42,16,4,-21,-18,-54,57,6,16,-32,-7,-62,-31,-6,-49,19,-45,33,-61,3,36,-50,53,-8,-21,19,-12,12,32,-22,-41,4,69,41,-14,-32,9,9,13,-32,58,30,-27,83,6,-25,-13,29,-22,3,0,T,678.1,5.19,14.87,903.4
+CHAIN,106,1,0.9966,370,278,89d0521b,0x1.d9124ap+7,0x1.d1249p+6,0x1.1d6db8p+8,0x1.d66db6p+6,0x1.005b6ep+8,0x1.2aa494p+7,0x1.e0fffep+7,0x1.4fa494p+7,0x1.16d24ap+8,0x1.54edb6p+7,E,-10,-5,-22,-88,46,88,-9,42,-11,17,-6,60,17,-1,-76,-5,4,1,-69,-7,5,43,-12,15,-6,-39,9,-11,-14,1,-45,25,-81,-16,-7,-25,17,26,-29,-36,-68,57,1,66,24,24,52,47,-15,29,86,45,-39,-45,83,-22,30,26,-6,21,-64,-70,-26,28,17,5,-18,-11,25,-32,-40,51,-46,14,18,10,-4,31,45,-6,44,-14,-7,-45,-39,59,21,11,19,24,-17,14,61,43,45,38,15,-63,39,18,46,-40,-61,46,32,-9,39,52,15,57,4,-25,-34,-19,-13,53,-25,51,-11,-5,-21,2,35,2,-29,29,16,4,T,678.1,5.04,13.95,903.3
+CHAIN_DONE,7,7
+I (15575) chain_test: Xong. 7 anh, 7 tim thay mat; PSRAM trong 5129 KB
+I (15575) main_task: Returned from app_main()
+
