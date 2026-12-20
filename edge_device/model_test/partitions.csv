@@ -1,0 +1,6 @@
+# Name,   Type, SubType, Offset,   Size, Flags
+# Flash 16 MB (ESP32-S3 N16R8). Cung offset voi partitions_3models.csv, nhung factory 4M va models 8M (ba model 2 158 704 byte, con rong de them du lieu).
+nvs,      data, nvs,     0x9000,   0x6000,
+phy_init, data, phy,     0xf000,   0x1000,
+factory,  app,  factory, 0x10000,  4M,
+models,   data, spiffs,  0x410000, 8M,

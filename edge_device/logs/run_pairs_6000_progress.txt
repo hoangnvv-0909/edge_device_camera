@@ -1,0 +1,5 @@
+﻿lo 0: 120 anh
+
+========================= [SUCCESS] Took 91.99 seconds =========================
+lo 0: 120 embedding; xong
+lo 1: 120 anh

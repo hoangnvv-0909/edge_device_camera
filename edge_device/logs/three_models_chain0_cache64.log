@@ -1,0 +1,91 @@
+﻿I (123) esp_image: segment 1: paddr=0003acb8 vaddr=3fc99000 sizeESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x8 (SPI_FAST_FLASH_BOOT)
+Saved PC:0x4004e919
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1710
+load:0x403c8700,len:0xec0
+load:0x403cb700,len:0x31d4
+entry 0x403c8944
+I (24) boot: ESP-IDF 5.5.0 2nd stage bootloader
+I (24) boot: compile time Dec  5 2026 09:16:22
+I (25) boot: Multicore bootloader
+I (25) boot: chip revision: v0.2
+I (27) boot: efuse block revision: v1.4
+I (31) qio_mode: Enabling QIO for flash chip MXIC
+I (35) boot.esp32s3: Boot SPI Speed : 80MHz
+I (39) boot.esp32s3: SPI Mode       : QIO
+I (43) boot.esp32s3: SPI Flash Size : 16MB
+I (47) boot: Enabling RNG early entropy source...
+I (51) boot: Partition Table:
+I (54) boot: ## Label            Usage          Type ST Offset   Length
+I (60) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (67) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (73) boot:  2 factory          factory app      00 00 00010000 00400000
+I (80) boot:  3 models           Unknown data     01 82 00410000 00800000
+I (86) boot: End of partition table
+I (90) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=2ac90h (175248) map
+I (123) esp_image: segment 1: paddr=0003acb8 vaddr=3fc99000 size=03264h ( 12900) load
+I (126) esp_image: segment 2: paddr=0003df24 vaddr=40378000 size=020f4h (  8436) load
+I (129) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=dcba8h (904104) map
+I (269) esp_image: segment 4: paddr=0011cbd0 vaddr=4037a0f4 size=0ee48h ( 61000) load
+I (281) esp_image: segment 5: paddr=0012ba20 vaddr=600fe000 size=00020h (    32) load
+I (288) boot: Loaded app from partition at offset 0x10000
+I (288) boot: Disabling RNG early entropy source...
+I (299) octal_psram: vendor id    : 0x0d (AP)
+I (299) octal_psram: dev id       : 0x02 (generation 3)
+I (299) octal_psram: density      : 0x03 (64 Mbit)
+I (301) octal_psram: good-die     : 0x01 (Pass)
+I (306) octal_psram: Latency      : 0x01 (Fixed)
+I (310) octal_psram: VCC          : 0x01 (3V)
+I (314) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (319) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (324) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (328) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (334) octal_psram: DriveStrength: 0x00 (1/1)
+I (338) MSPI Timing: PSRAM timing tuning index: 5
+I (342) esp_psram: Found 8MB PSRAM device
+I (346) esp_psram: Speed: 80MHz
+I (349) cpu_start: Multicore app
+I (637) esp_psram: SPI SRAM memory test OK
+I (646) cpu_start: Pro cpu start user code
+I (646) cpu_start: cpu freq: 240000000 Hz
+I (646) app_init: Application information:
+I (646) app_init: Project name:     three_models
+I (650) app_init: App version:      1.0
+I (654) app_init: Compile time:     Dec  5 2026 09:09:54
+I (659) app_init: ELF file SHA256:  cd13ec0b5...
+I (663) app_init: ESP-IDF:          5.5.0
+I (667) efuse_init: Min chip rev:     v0.0
+I (671) efuse_init: Max chip rev:     v0.99 
+I (675) efuse_init: Chip rev:         v0.2
+I (678) heap_init: Initializing. RAM available for dynamic allocation:
+I (685) heap_init: At 3FCC9670 len 000200A0 (128 KiB): RAM
+I (690) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (695) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM
+I (700) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (707) spi_flash: detected chip: mxic
+I (710) spi_flash: flash io: qio
+I (713) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (720) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (726) main_task: Started on CPU0
+I (736) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (736) main_task: Calling app_main()
+I (736) three_models: [boot] internal free=137 KB, PSRAM free=8189 KB (kh???i l???n nh???t 8064 KB)
+I (1046) three_models: SPIFFS: 5421 KB dung / 7522 KB
+I (1046) three_models: [EXP] truoc khi nap model: noi bo trong 133 KB, khoi lien lon nhat 76 KB
+I (1616) three_models: Load RetinaFace224  560 ms, PSRAM dung them 860 KB
+I (2346) three_models: Load MobileFaceNet  738 ms, PSRAM dung them 1947 KB
+I (2926) three_models: Load Pico224        577 ms, PSRAM dung them 924 KB
+I (2926) three_models: [sau khi nap ca 3] internal free=61 KB, PSRAM free=4458 KB (kh???i l???n nh???t 4352 KB)
+CHAIN,0,1,0.9948,500,375,c8c45d67,0x1.e5b6dap+7,0x1.c9249p+6,0x1.286db4p+8,0x1.de9248p+6,0x1.067ffep+8,0x1.1db6dap+7,0x1.de9248p+7,0x1.4fb6dap+7,0x1.185b6cp+8,0x1.5a6db6p+7,E,32,-46,17,-87,10,21,-31,65,24,-19,-9,62,14,-21,2,-4,-2,4,35,12,73,-36,3,4,18,-43,28,25,-3,17,28,43,3,-17,-1,36,-31,1,48,57,-45,-67,2,-23,22,18,16,-8,-5,4,15,-8,4,41,48,34,29,4,24,1,6,-75,3,-14,1,59,-6,-81,5,-19,45,31,76,-33,31,-8,4,-18,49,18,51,19,38,-21,24,-11,-2,36,38,55,25,-11,-9,32,27,-2,4,-31,75,18,68,-11,-78,25,-11,37,18,-15,-28,95,-13,5,-38,-3,1,17,-8,3,21,-39,-16,-38,-25,-39,-52,-6,-7,-43,T,288.7,3.65,13.79,288.9
+CHAIN,1,1,0.9968,327,500,53c4a93c,0x1.34edb6p+6,0x1.5a6db6p+7,0x1.1776dap+7,0x1.416db6p+7,0x1.91c92p+6,0x1.97249p+7,0x1.7536d8p+6,0x1.d3db6ep+7,0x1.2ce492p+7,0x1.be6db6p+7,E,32,-61,3,-61,14,5,21,25,-79,-33,-31,-34,-31,-32,15,-52,-40,6,67,46,-10,-63,23,-5,32,15,3,11,34,18,39,54,-19,-7,-19,-71,-26,27,33,-41,-8,15,-9,-26,7,-19,1,-2,16,-18,29,10,32,23,-7,7,-77,-33,25,23,-16,-54,40,-38,10,33,-45,-38,6,-13,7,20,67,-29,-33,-28,-24,-8,15,21,70,-1,-7,-18,48,3,-37,75,15,3,-14,-21,-44,12,-33,52,5,16,17,41,26,13,-72,-27,-57,27,28,-40,11,18,-37,24,34,43,-22,-18,41,7,-14,-52,-71,23,-76,-38,-61,65,11,13,T,287.8,3.69,13.71,288.6
+CHAIN,2,1,0.9987,500,281,c59a889d,0x1.02edb6p+8,0x1.c036d8p+6,0x1.315b6ep+8,0x1.9c7ffep+6,0x1.16924ap+8,0x1.0e8924p+7,0x1.1136dap+8,0x1.408924p+7,0x1.36b6dcp+8,0x1.323ffcp+7,E,5,34,45,-27,7,-8,-28,17,-12,16,-28,27,-60,-56,9,66,-12,-39,34,-9,38,21,-18,19,-40,-95,20,-48,-16,31,-40,-25,-69,30,22,-5,-30,-3,38,-58,-15,25,10,-8,47,2,-12,-4,-19,-6,-23,2,-23,-3,-16,-5,-35,9,44,-26,-46,-34,-6,-4,10,-38,15,-33,35,18,-20,17,-14,-60,-4,16,29,-25,-42,1,2,-21,-2,62,28,2,-63,28,66,41,39,-12,5,26,40,-14,2,-4,-2,5,-30,-34,-27,8,30,-39,-39,10,-4,24,5,3,19,1,-30,2,8,-18,-32,-6,-52,10,5,13,-57,9,10,-28,T,287.8,3.65,13.39,288.5
+CHAIN,3,1,0.9756,341,500,b10068b9,0x1.4976dap+7,0x1.badb6cp+6,0x1.9b9b6cp+7,0x1.b3b6dap+6,0x1.745248p+7,0x1.16924ap+7,0x1.509b6cp+7,0x1.3a4924p+7,0x1.90e492p+7,0x1.3a4924p+7,E,-19,-30,-4,-3,79,3,-27,46,3,75,60,30,17,22,-19,-34,0,-50,-5,-39,4,-19,33,1,1,-52,94,-39,-9,38,-17,-37,-10,91,-30,10,80,-17,-10,-55,2,29,-21,45,8,5,9,20,-56,-60,17,11,17,-20,-12,58,26,-24,56,-4,37,3,45,23,-29,-44,-60,19,38,-35,-11,23,87,-71,41,-26,52,43,50,-53,32,-46,-8,46,31,-47,-5,74,55,-8,4,-55,-26,29,1,-52,3,-41,27,62,-37,12,-32,52,-42,14,19,14,47,27,2,-9,-30,-23,-15,85,-33,-23,-56,-6,-54,-1,3,-28,17,56,32,-12,T,287.8,3.69,13.32,288.5
+CHAIN,4,1,0.9990,246,376,b0ce71ef,0x1.566db8p+7,0x1.1caf8ap+7,0x1.86c57cp+7,0x1.175074p+7,0x1.96e2bep+7,0x1.4a57c4p+7,0x1.612be6p+7,0x1.82be2cp+7,0x1.897508p+7,0x1.800ea2p+7,E,-7,-34,27,-16,14,9,-7,26,34,61,13,22,-69,31,-6,0,20,-2,22,0,-31,56,69,45,21,-20,-3,-48,-56,28,26,12,12,35,50,42,-76,1,15,41,-21,30,9,-33,40,21,-7,-11,-38,-23,60,-3,-11,45,-23,39,21,16,15,16,-28,-11,-34,33,-68,11,19,26,-10,37,57,-46,-9,24,36,4,-18,-37,-30,-37,23,-38,27,32,3,30,0,49,20,21,65,-23,-39,-20,72,-10,8,-36,5,70,32,-82,10,17,-58,-17,34,-2,65,58,21,34,10,-6,9,36,-52,-3,20,-45,-38,-56,45,7,-44,14,-19,-79,T,287.8,3.65,13.16,288.6
+CHAIN,5,1,0.9966,189,316,2f01854e,0x1.6c875p+6,0x1.cc7506p+6,0x1.09c75p+7,0x1.cc7506p+6,0x1.c24ccep+6,0x1.1c6666p+7,0x1.7e95eep+6,0x1.450752p+7,0x1.f878aep+6,0x1.450752p+7,E,17,-44,42,-65,51,5,14,-5,-22,-27,19,62,9,-25,22,-26,-38,-29,31,-19,21,0,-35,14,-5,-31,11,16,-70,-32,-25,-42,2,-96,22,62,-3,31,77,6,10,18,-44,-12,1,-26,-1,-5,21,-27,-17,-5,13,-30,-31,21,-32,7,-61,-52,-8,19,-13,20,27,-12,-60,-7,54,29,-66,20,36,-46,-32,-5,-1,53,-19,-21,-27,19,-32,39,24,2,32,82,97,-30,-36,-3,-37,96,33,-38,14,-4,7,-66,0,-43,-50,15,4,55,-57,6,6,8,-27,0,-84,-11,27,36,50,12,-5,26,-49,68,-10,-19,15,20,26,-91,T,287.8,3.65,13.35,288.6
+CHAIN_DONE,6,6
+I (8266) three_models: Chain xong. 6 anh, 6 tim thay mat; PSRAM trong 4405 KB
+I (8266) main_task: Returned from app_main()
+

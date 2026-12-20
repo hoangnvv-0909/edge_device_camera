@@ -1,0 +1,6 @@
+.pio/
+managed_components/
+data/
+__pycache__/
+sdkconfig.esp32s3
+build.log

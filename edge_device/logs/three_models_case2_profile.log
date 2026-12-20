@@ -1,0 +1,602 @@
+﻿I (123) esp_image: segment 1: paddr=0003aae0 vaddr=3fc95000 sizeESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0x2a (SPI_FAST_FLASH_BOOT)
+Saved PC:0x403771fe
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1710
+load:0x403c8700,len:0xec0
+load:0x403cb700,len:0x31d4
+entry 0x403c8944
+I (24) boot: ESP-IDF 5.5.0 2nd stage bootloader
+I (24) boot: compile time Nov 29 2026 09:54:16
+I (25) boot: Multicore bootloader
+I (25) boot: chip revision: v0.2
+I (27) boot: efuse block revision: v1.4
+I (31) qio_mode: Enabling QIO for flash chip MXIC
+I (36) boot.esp32s3: Boot SPI Speed : 80MHz
+I (39) boot.esp32s3: SPI Mode       : QIO
+I (43) boot.esp32s3: SPI Flash Size : 16MB
+I (47) boot: Enabling RNG early entropy source...
+I (51) boot: Partition Table:
+I (54) boot: ## Label            Usage          Type ST Offset   Length
+I (60) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (67) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (73) boot:  2 factory          factory app      00 00 00010000 00400000
+I (80) boot:  3 models           Unknown data     01 82 00410000 00800000
+I (86) boot: End of partition table
+I (90) esp_image: segment 0: paddr=00010020 vaddr=3c0e0020 size=2aab8h (174776) map
+I (123) esp_image: segment 1: paddr=0003aae0 vaddr=3fc95000 size=03264h ( 12900) load
+I (126) esp_image: segment 2: paddr=0003dd4c vaddr=40374000 size=022cch (  8908) load
+I (129) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=db8e4h (899300) map
+I (268) esp_image: segment 4: paddr=0011b90c vaddr=403762cc size=0ec70h ( 60528) load
+I (280) esp_image: segment 5: paddr=0012a584 vaddr=600fe000 size=00020h (    32) load
+I (287) boot: Loaded app from partition at offset 0x10000
+I (287) boot: Disabling RNG early entropy source...
+I (298) octal_psram: vendor id    : 0x0d (AP)
+I (298) octal_psram: dev id       : 0x02 (generation 3)
+I (299) octal_psram: density      : 0x03 (64 Mbit)
+I (300) octal_psram: good-die     : 0x01 (Pass)
+I (305) octal_psram: Latency      : 0x01 (Fixed)
+I (309) octal_psram: VCC          : 0x01 (3V)
+I (313) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (318) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (323) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (327) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (333) octal_psram: DriveStrength: 0x00 (1/1)
+I (338) MSPI Timing: PSRAM timing tuning index: 5
+I (341) esp_psram: Found 8MB PSRAM device
+I (345) esp_psram: Speed: 80MHz
+I (348) cpu_start: Multicore app
+I (764) esp_psram: SPI SRAM memory test OK
+I (773) cpu_start: Pro cpu start user code
+I (773) cpu_start: cpu freq: 240000000 Hz
+I (773) app_init: Application information:
+I (773) app_init: Project name:     three_models
+I (777) app_init: App version:      1.0
+I (781) app_init: Compile time:     Nov 29 2026 09:51:30
+I (786) app_init: ELF file SHA256:  66a20b564...
+I (790) app_init: ESP-IDF:          5.5.0
+I (794) efuse_init: Min chip rev:     v0.0
+I (797) efuse_init: Max chip rev:     v0.99 
+I (801) efuse_init: Chip rev:         v0.2
+I (805) heap_init: Initializing. RAM available for dynamic allocation:
+I (812) heap_init: At 3FCC5670 len 000240A0 (144 KiB): RAM
+I (817) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (822) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (827) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM
+I (832) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (839) spi_flash: detected chip: mxic
+I (842) spi_flash: flash io: qio
+I (846) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (852) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (858) main_task: Started on CPU0
+I (868) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (868) main_task: Calling app_main()
+I (868) three_models: [boot] internal free=184 KB, PSRAM free=8189 KB (kh???i l???n nh???t 8064 KB)
+I (1188) three_models: SPIFFS: 2775 KB dung / 7522 KB
+I (1728) three_models: Load RetinaFace224  544 ms, PSRAM dung them 858 KB
+I (2468) three_models: Load MobileFaceNet  736 ms, PSRAM dung them 1936 KB
+I (2998) three_models: Load Pico224        531 ms, PSRAM dung them 886 KB
+I (2998) three_models: [sau khi nap ca 3] internal free=67 KB, PSRAM free=4509 KB (kh???i l???n nh???t 4352 KB)
+I (3008) three_models: ---- RetinaFace224 ----
+I (3338) three_models: input input0 size=150528 exp=0
+I (12218) three_models: run(): 676.3 ms trung binh (10 lan, khong tinh nap anh)
+I (12898) three_models: [sau run] internal free=67 KB, PSRAM free=4346 KB (kh???i l???n nh???t 4224 KB)
+I (12898) three_models: output 592 size=20580 dtype=int8 exp=-3
+I (13268) three_models:   592        vs sim  cosine=0.99999 maxabs=0.1250
+I (13728) three_models:   592        vs fp32 cosine=0.95461 maxabs=3.3210
+I (13728) three_models: output 593 size=4116 dtype=float exp=0
+I (13778) three_models:   593        vs sim  cosine=1.00000 maxabs=0.0002
+I (13908) three_models:   593        vs fp32 cosine=0.99991 maxabs=0.1640
+I (13908) three_models: output output0 size=8232 dtype=int8 exp=-4
+I (14238) three_models:   output0    vs sim  cosine=0.99999 maxabs=0.0625
+I (14638) three_models:   output0    vs fp32 cosine=0.95031 maxabs=2.0910
+I (14648) three_models: rf_decode: 1 mat, 0.4 ms
+I (14648) three_models:   det0 box=(75.83 42.06 146.57 138.74) score=0.996 kps=(97.6 78.4)(129.6 79.2)(114.4 99.2)(99.2 112.0)(126.4 112.8)
+I (14648) three_models: ---- MobileFaceNet ----
+I (14998) three_models: input input size=37632 exp=-7
+I (26608) three_models: run(): 892.0 ms trung binh (10 lan, khong tinh nap anh)
+I (27498) three_models: [sau run] internal free=67 KB, PSRAM free=4419 KB (kh???i l???n nh???t 4224 KB)
+I (27498) three_models: output embedding size=128 dtype=int8 exp=-8
+I (27548) three_models:   embedding  vs sim  cosine=0.98039 maxabs=0.1328
+I (27648) three_models:   embedding  vs fp32 cosine=0.83857 maxabs=0.3097
+I (28548) three_models:   embedding [off128] vs sim  cosine=0.98071 maxabs=0.0781
+I (28548) three_models:   embedding [off128] vs fp32 cosine=0.83278 maxabs=0.3018
+I (28548) three_models:   embedding off127 vs off128 cosine=0.99066
+I (28558) three_models: ---- Pico224 ----
+I (28928) three_models: input images size=150528 exp=-7
+I (31188) three_models: run(): 167.7 ms trung binh (10 lan, khong tinh nap anh)
+I (31368) three_models: [sau run] internal free=67 KB, PSRAM free=4287 KB (kh???i l???n nh???t 4096 KB)
+I (31368) three_models: output box0 size=3136 dtype=int8 exp=-4
+I (31408) three_models:   box0       vs sim  cosine=0.99876 maxabs=0.8125
+I (31538) three_models:   box0       vs fp32 cosine=0.99512 maxabs=1.8735
+I (31538) three_models: output box1 size=784 dtype=int8 exp=-2
+I (31568) three_models:   box1       vs sim  cosine=0.99821 maxabs=0.7500
+I (31688) three_models:   box1       vs fp32 cosine=0.79799 maxabs=28.4214
+I (31688) three_models: output box2 size=196 dtype=int8 exp=-6
+I (31718) three_models:   box2       vs sim  cosine=1.00000 maxabs=0.0156
+I (31838) three_models:   box2       vs fp32 cosine=0.99999 maxabs=0.0422
+I (31838) three_models: output score0 size=1568 dtype=int8 exp=-1
+I (31868) three_models:   score0     vs sim  cosine=0.99950 maxabs=2.5000
+I (31998) three_models:   score0     vs fp32 cosine=0.99610 maxabs=17.1912
+I (31998) three_models: output score1 size=392 dtype=int8 exp=-1
+I (32028) three_models:   score1     vs sim  cosine=0.99916 maxabs=5.0000
+I (32148) three_models:   score1     vs fp32 cosine=0.99220 maxabs=28.6380
+I (32148) three_models: output score2 size=98 dtype=int8 exp=0
+I (32168) three_models:   score2     vs sim  cosine=0.99984 maxabs=2.0000
+I (32288) three_models:   score2     vs fp32 cosine=0.99623 maxabs=12.1286
+I (32298) three_models: pico_decode: 1 vat, 2.9 ms
+I (32298) three_models:   det0 cls=1(head) box=(72.00 8.00 136.00 92.00) score=0.818
+I (37508) three_models: Xen ke 3 vong x 3 model: PSRAM free 4435 -> 4435 KB
+I (37508) three_models: ==== PROFILE RetinaFace224 ====
+
+I (37868) dl::Model: model:main_graph, version:0
+I (38568) dl::Model: +--------------------------------------------+------------------+----------+
+I (38568) dl::Model: |                              module summary                              |
+I (38578) dl::Model: +--------------------------------------------+------------------+----------+
+I (38578) dl::Model: | name                                       | type             | latency  |
+I (38588) dl::Model: +--------------------------------------------+------------------+----------+
+I (38598) dl::Model: | /body/stage1/stage1.0/stage1.0.0/Conv      | Conv             | 89769us  |
+I (38608) dl::Model: +--------------------------------------------+------------------+----------+
+I (38618) dl::Model: | /body/stage1/stage1.0/stage1.0.2/LeakyRelu | LeakyRelu        | 6578us   |
+I (38628) dl::Model: +--------------------------------------------+------------------+----------+
+I (38638) dl::Model: | /body/stage1/stage1.1/stage1.1.0/Conv      | Conv             | 13942us  |
+I (38638) dl::Model: +--------------------------------------------+------------------+----------+
+I (38648) dl::Model: | /body/stage1/stage1.1/stage1.1.2/LeakyRelu | LeakyRelu        | 6578us   |
+I (38658) dl::Model: +--------------------------------------------+------------------+----------+
+I (38668) dl::Model: | /body/stage1/stage1.1/stage1.1.3/Conv      | Conv             | 12243us  |
+I (38678) dl::Model: +--------------------------------------------+------------------+----------+
+I (38688) dl::Model: | /body/stage1/stage1.1/stage1.1.5/LeakyRelu | LeakyRelu        | 13141us  |
+I (38698) dl::Model: +--------------------------------------------+------------------+----------+
+I (38698) dl::Model: | /body/stage1/stage1.2/stage1.2.0/Conv      | Conv             | 5871us   |
+I (38708) dl::Model: +--------------------------------------------+------------------+----------+
+I (38718) dl::Model: | /body/stage1/stage1.2/stage1.2.2/LeakyRelu | LeakyRelu        | 3288us   |
+I (38728) dl::Model: +--------------------------------------------+------------------+----------+
+I (38738) dl::Model: | /body/stage1/stage1.2/stage1.2.3/Conv      | Conv             | 4244us   |
+I (38748) dl::Model: +--------------------------------------------+------------------+----------+
+I (38758) dl::Model: | /body/stage1/stage1.2/stage1.2.5/LeakyRelu | LeakyRelu        | 6573us   |
+I (38758) dl::Model: +--------------------------------------------+------------------+----------+
+I (38768) dl::Model: | /body/stage1/stage1.3/stage1.3.0/Conv      | Conv             | 4942us   |
+I (38778) dl::Model: +--------------------------------------------+------------------+----------+
+I (38788) dl::Model: | /body/stage1/stage1.3/stage1.3.2/LeakyRelu | LeakyRelu        | 6573us   |
+I (38798) dl::Model: +--------------------------------------------+------------------+----------+
+I (38808) dl::Model: | /body/stage1/stage1.3/stage1.3.3/Conv      | Conv             | 5340us   |
+I (38818) dl::Model: +--------------------------------------------+------------------+----------+
+I (38818) dl::Model: | /body/stage1/stage1.3/stage1.3.5/LeakyRelu | LeakyRelu        | 6572us   |
+I (38828) dl::Model: +--------------------------------------------+------------------+----------+
+I (38838) dl::Model: | /body/stage1/stage1.4/stage1.4.0/Conv      | Conv             | 2860us   |
+I (38848) dl::Model: +--------------------------------------------+------------------+----------+
+I (38858) dl::Model: | /body/stage1/stage1.4/stage1.4.2/LeakyRelu | LeakyRelu        | 1626us   |
+I (38868) dl::Model: +--------------------------------------------+------------------+----------+
+I (38878) dl::Model: | /body/stage1/stage1.4/stage1.4.3/Conv      | Conv             | 2047us   |
+I (38878) dl::Model: +--------------------------------------------+------------------+----------+
+I (38888) dl::Model: | /body/stage1/stage1.4/stage1.4.5/LeakyRelu | LeakyRelu        | 3287us   |
+I (38898) dl::Model: +--------------------------------------------+------------------+----------+
+I (38908) dl::Model: | /body/stage1/stage1.5/stage1.5.0/Conv      | Conv             | 2606us   |
+I (38918) dl::Model: +--------------------------------------------+------------------+----------+
+I (38928) dl::Model: | /body/stage1/stage1.5/stage1.5.2/LeakyRelu | LeakyRelu        | 3289us   |
+I (38938) dl::Model: +--------------------------------------------+------------------+----------+
+I (38938) dl::Model: | /body/stage1/stage1.5/stage1.5.3/Conv      | Conv             | 3027us   |
+I (38948) dl::Model: +--------------------------------------------+------------------+----------+
+I (38958) dl::Model: | /body/stage1/stage1.5/stage1.5.5/LeakyRelu | LeakyRelu        | 3285us   |
+I (38968) dl::Model: +--------------------------------------------+------------------+----------+
+I (38978) dl::Model: | /body/stage2/stage2.0/stage2.0.0/Conv      | Conv             | 1591us   |
+I (38988) dl::Model: +--------------------------------------------+------------------+----------+
+I (38998) dl::Model: | /fpn/output1/output1.0/Conv                | Conv             | 2880us   |
+I (38998) dl::Model: +--------------------------------------------+------------------+----------+
+I (39008) dl::Model: | /body/stage2/stage2.0/stage2.0.2/LeakyRelu | LeakyRelu        | 830us    |
+I (39018) dl::Model: +--------------------------------------------+------------------+----------+
+I (39028) dl::Model: | /fpn/output1/output1.2/LeakyRelu           | LeakyRelu        | 3281us   |
+I (39038) dl::Model: +--------------------------------------------+------------------+----------+
+I (39048) dl::Model: | /body/stage2/stage2.0/stage2.0.3/Conv      | Conv             | 1534us   |
+I (39058) dl::Model: +--------------------------------------------+------------------+----------+
+I (39058) dl::Model: | /body/stage2/stage2.0/stage2.0.5/LeakyRelu | LeakyRelu        | 1593us   |
+I (39068) dl::Model: +--------------------------------------------+------------------+----------+
+I (39078) dl::Model: | /body/stage2/stage2.1/stage2.1.0/Conv      | Conv             | 982us    |
+I (39088) dl::Model: +--------------------------------------------+------------------+----------+
+I (39098) dl::Model: | /body/stage2/stage2.1/stage2.1.2/LeakyRelu | LeakyRelu        | 1434us   |
+I (39108) dl::Model: +--------------------------------------------+------------------+----------+
+I (39118) dl::Model: | /body/stage2/stage2.1/stage2.1.3/Conv      | Conv             | 2688us   |
+I (39118) dl::Model: +--------------------------------------------+------------------+----------+
+I (39128) dl::Model: | /body/stage2/stage2.1/stage2.1.5/LeakyRelu | LeakyRelu        | 1615us   |
+I (39138) dl::Model: +--------------------------------------------+------------------+----------+
+I (39148) dl::Model: | /body/stage2/stage2.2/stage2.2.0/Conv      | Conv             | 969us    |
+I (39158) dl::Model: +--------------------------------------------+------------------+----------+
+I (39168) dl::Model: | /body/stage2/stage2.2/stage2.2.2/LeakyRelu | LeakyRelu        | 1432us   |
+I (39178) dl::Model: +--------------------------------------------+------------------+----------+
+I (39188) dl::Model: | /body/stage2/stage2.2/stage2.2.3/Conv      | Conv             | 2717us   |
+I (39188) dl::Model: +--------------------------------------------+------------------+----------+
+I (39198) dl::Model: | /body/stage2/stage2.2/stage2.2.5/LeakyRelu | LeakyRelu        | 1620us   |
+I (39208) dl::Model: +--------------------------------------------+------------------+----------+
+I (39218) dl::Model: | /body/stage2/stage2.3/stage2.3.0/Conv      | Conv             | 982us    |
+I (39228) dl::Model: +--------------------------------------------+------------------+----------+
+I (39238) dl::Model: | /body/stage2/stage2.3/stage2.3.2/LeakyRelu | LeakyRelu        | 1428us   |
+I (39248) dl::Model: +--------------------------------------------+------------------+----------+
+I (39248) dl::Model: | /body/stage2/stage2.3/stage2.3.3/Conv      | Conv             | 2720us   |
+I (39258) dl::Model: +--------------------------------------------+------------------+----------+
+I (39268) dl::Model: | /body/stage2/stage2.3/stage2.3.5/LeakyRelu | LeakyRelu        | 1617us   |
+I (39278) dl::Model: +--------------------------------------------+------------------+----------+
+I (39288) dl::Model: | /body/stage2/stage2.4/stage2.4.0/Conv      | Conv             | 982us    |
+I (39298) dl::Model: +--------------------------------------------+------------------+----------+
+I (39308) dl::Model: | /body/stage2/stage2.4/stage2.4.2/LeakyRelu | LeakyRelu        | 1439us   |
+I (39308) dl::Model: +--------------------------------------------+------------------+----------+
+I (39318) dl::Model: | /body/stage2/stage2.4/stage2.4.3/Conv      | Conv             | 2652us   |
+I (39328) dl::Model: +--------------------------------------------+------------------+----------+
+I (39338) dl::Model: | /body/stage2/stage2.4/stage2.4.5/LeakyRelu | LeakyRelu        | 1609us   |
+I (39348) dl::Model: +--------------------------------------------+------------------+----------+
+I (39358) dl::Model: | /body/stage2/stage2.5/stage2.5.0/Conv      | Conv             | 997us    |
+I (39368) dl::Model: +--------------------------------------------+------------------+----------+
+I (39368) dl::Model: | /body/stage2/stage2.5/stage2.5.2/LeakyRelu | LeakyRelu        | 1442us   |
+I (39378) dl::Model: +--------------------------------------------+------------------+----------+
+I (39388) dl::Model: | /body/stage2/stage2.5/stage2.5.3/Conv      | Conv             | 2680us   |
+I (39398) dl::Model: +--------------------------------------------+------------------+----------+
+I (39408) dl::Model: | /body/stage2/stage2.5/stage2.5.5/LeakyRelu | LeakyRelu        | 1617us   |
+I (39418) dl::Model: +--------------------------------------------+------------------+----------+
+I (39428) dl::Model: | /body/stage3/stage3.0/stage3.0.0/Conv      | Conv             | 309us    |
+I (39428) dl::Model: +--------------------------------------------+------------------+----------+
+I (39438) dl::Model: | /fpn/output2/output2.0/Conv                | Conv             | 1414us   |
+I (39448) dl::Model: +--------------------------------------------+------------------+----------+
+I (39458) dl::Model: | /body/stage3/stage3.0/stage3.0.2/LeakyRelu | LeakyRelu        | 406us    |
+I (39468) dl::Model: +--------------------------------------------+------------------+----------+
+I (39478) dl::Model: | /fpn/output2/output2.2/LeakyRelu           | LeakyRelu        | 756us    |
+I (39488) dl::Model: +--------------------------------------------+------------------+----------+
+I (39488) dl::Model: | /body/stage3/stage3.0/stage3.0.3/Conv      | Conv             | 7717us   |
+I (39498) dl::Model: +--------------------------------------------+------------------+----------+
+I (39508) dl::Model: | /body/stage3/stage3.0/stage3.0.5/LeakyRelu | LeakyRelu        | 823us    |
+I (39518) dl::Model: +--------------------------------------------+------------------+----------+
+I (39528) dl::Model: | /body/stage3/stage3.1/stage3.1.0/Conv      | Conv             | 367us    |
+I (39538) dl::Model: +--------------------------------------------+------------------+----------+
+I (39548) dl::Model: | /body/stage3/stage3.1/stage3.1.2/LeakyRelu | LeakyRelu        | 688us    |
+I (39548) dl::Model: +--------------------------------------------+------------------+----------+
+I (39558) dl::Model: | /body/stage3/stage3.1/stage3.1.3/Conv      | Conv             | 53790us  |
+I (39568) dl::Model: +--------------------------------------------+------------------+----------+
+I (39578) dl::Model: | /body/stage3/stage3.1/stage3.1.5/LeakyRelu | LeakyRelu        | 823us    |
+I (39588) dl::Model: +--------------------------------------------+------------------+----------+
+I (39598) dl::Model: | /fpn/output3/output3.0/Conv                | Conv             | 603us    |
+I (39608) dl::Model: +--------------------------------------------+------------------+----------+
+I (39608) dl::Model: | /fpn/output3/output3.2/LeakyRelu           | LeakyRelu        | 181us    |
+I (39618) dl::Model: +--------------------------------------------+------------------+----------+
+I (39628) dl::Model: | /fpn/Resize                                | Resize           | 411us    |
+I (39638) dl::Model: +--------------------------------------------+------------------+----------+
+I (39648) dl::Model: | /ssh3/conv3X3/conv3X3.0/Conv               | Conv             | 850us    |
+I (39658) dl::Model: +--------------------------------------------+------------------+----------+
+I (39668) dl::Model: | /ssh3/conv5X5_1/conv5X5_1.0/Conv           | Conv             | 445us    |
+I (39668) dl::Model: +--------------------------------------------+------------------+----------+
+I (39678) dl::Model: | /fpn/Add                                   | Add              | 569us    |
+I (39688) dl::Model: +--------------------------------------------+------------------+----------+
+I (39698) dl::Model: | /ssh3/conv5X5_1/conv5X5_1.2/LeakyRelu      | LeakyRelu        | 66us     |
+I (39708) dl::Model: +--------------------------------------------+------------------+----------+
+I (39718) dl::Model: | /fpn/merge2/merge2.0/Conv                  | Conv             | 51986us  |
+I (39728) dl::Model: +--------------------------------------------+------------------+----------+
+I (39738) dl::Model: | /ssh3/conv5X5_2/conv5X5_2.0/Conv           | Conv             | 159us    |
+I (39738) dl::Model: +--------------------------------------------+------------------+----------+
+I (39748) dl::Model: | /ssh3/conv7X7_2/conv7X7_2.0/Conv           | Conv             | 143us    |
+I (39758) dl::Model: +--------------------------------------------+------------------+----------+
+I (39768) dl::Model: | /fpn/merge2/merge2.2/LeakyRelu             | LeakyRelu        | 816us    |
+I (39778) dl::Model: +--------------------------------------------+------------------+----------+
+I (39788) dl::Model: | /ssh3/conv7X7_2/conv7X7_2.2/LeakyRelu      | LeakyRelu        | 51us     |
+I (39798) dl::Model: +--------------------------------------------+------------------+----------+
+I (39798) dl::Model: | /fpn/Resize_1                              | Resize           | 1452us   |
+I (39808) dl::Model: +--------------------------------------------+------------------+----------+
+I (39818) dl::Model: | /ssh2/conv3X3/conv3X3.0/Conv               | Conv             | 2119us   |
+I (39828) dl::Model: +--------------------------------------------+------------------+----------+
+I (39838) dl::Model: | /ssh2/conv5X5_1/conv5X5_1.0/Conv           | Conv             | 927us    |
+I (39848) dl::Model: +--------------------------------------------+------------------+----------+
+I (39858) dl::Model: | /ssh3/conv7x7_3/conv7x7_3.0/Conv           | Conv             | 157us    |
+I (39858) dl::Model: +--------------------------------------------+------------------+----------+
+I (39868) dl::Model: | /fpn/Add_1                                 | Add              | 2215us   |
+I (39878) dl::Model: +--------------------------------------------+------------------+----------+
+I (39888) dl::Model: | /ssh2/conv5X5_1/conv5X5_1.2/LeakyRelu      | LeakyRelu        | 218us    |
+I (39898) dl::Model: +--------------------------------------------+------------------+----------+
+I (39908) dl::Model: | /ssh3/Concat                               | Concat           | 194us    |
+I (39918) dl::Model: +--------------------------------------------+------------------+----------+
+I (39918) dl::Model: | /fpn/merge1/merge1.0/Conv                  | Conv             | 258205us |
+I (39928) dl::Model: +--------------------------------------------+------------------+----------+
+I (39938) dl::Model: | /ssh2/conv5X5_2/conv5X5_2.0/Conv           | Conv             | 405us    |
+I (39948) dl::Model: +--------------------------------------------+------------------+----------+
+I (39958) dl::Model: | /ssh2/conv7X7_2/conv7X7_2.0/Conv           | Conv             | 346us    |
+I (39968) dl::Model: +--------------------------------------------+------------------+----------+
+I (39978) dl::Model: | /ssh3/Relu                                 | Relu             | 215us    |
+I (39978) dl::Model: +--------------------------------------------+------------------+----------+
+I (39988) dl::Model: | /fpn/merge1/merge1.2/LeakyRelu             | LeakyRelu        | 3282us   |
+I (39998) dl::Model: +--------------------------------------------+------------------+----------+
+I (40008) dl::Model: | /ssh2/conv7X7_2/conv7X7_2.2/LeakyRelu      | LeakyRelu        | 222us    |
+I (40018) dl::Model: +--------------------------------------------+------------------+----------+
+I (40028) dl::Model: | /BboxHead.2/conv1x1/Conv                   | Conv             | 270us    |
+I (40038) dl::Model: +--------------------------------------------+------------------+----------+
+I (40038) dl::Model: | /ClassHead.2/conv1x1/Conv                  | Conv             | 118us    |
+I (40048) dl::Model: +--------------------------------------------+------------------+----------+
+I (40058) dl::Model: | /LandmarkHead.2/conv1x1/Conv               | Conv             | 217us    |
+I (40068) dl::Model: +--------------------------------------------+------------------+----------+
+I (40078) dl::Model: | /ssh1/conv3X3/conv3X3.0/Conv               | Conv             | 7096us   |
+I (40088) dl::Model: +--------------------------------------------+------------------+----------+
+I (40098) dl::Model: | /ssh1/conv5X5_1/conv5X5_1.0/Conv           | Conv             | 3718us   |
+I (40098) dl::Model: +--------------------------------------------+------------------+----------+
+I (40108) dl::Model: | /ssh2/conv7x7_3/conv7x7_3.0/Conv           | Conv             | 396us    |
+I (40118) dl::Model: +--------------------------------------------+------------------+----------+
+I (40128) dl::Model: | /BboxHead.2/Reshape                        | Reshape          | 10us     |
+I (40138) dl::Model: +--------------------------------------------+------------------+----------+
+I (40148) dl::Model: | /ClassHead.2/Reshape                       | Reshape          | 4us      |
+I (40158) dl::Model: +--------------------------------------------+------------------+----------+
+I (40158) dl::Model: | /LandmarkHead.2/Reshape                    | Reshape          | 4us      |
+I (40168) dl::Model: +--------------------------------------------+------------------+----------+
+I (40178) dl::Model: | /ssh1/conv5X5_1/conv5X5_1.2/LeakyRelu      | LeakyRelu        | 807us    |
+I (40188) dl::Model: +--------------------------------------------+------------------+----------+
+I (40198) dl::Model: | /ssh2/Concat                               | Concat           | 618us    |
+I (40208) dl::Model: +--------------------------------------------+------------------+----------+
+I (40218) dl::Model: | PPQ_Operation_9                            | RequantizeLinear | 91us     |
+I (40218) dl::Model: +--------------------------------------------+------------------+----------+
+I (40228) dl::Model: | PPQ_Operation_11                           | RequantizeLinear | 48us     |
+I (40238) dl::Model: +--------------------------------------------+------------------+----------+
+I (40248) dl::Model: | /ssh1/conv5X5_2/conv5X5_2.0/Conv           | Conv             | 1340us   |
+I (40258) dl::Model: +--------------------------------------------+------------------+----------+
+I (40268) dl::Model: | /ssh1/conv7X7_2/conv7X7_2.0/Conv           | Conv             | 1301us   |
+I (40278) dl::Model: +--------------------------------------------+------------------+----------+
+I (40288) dl::Model: | /ssh2/Relu                                 | Relu             | 830us    |
+I (40288) dl::Model: +--------------------------------------------+------------------+----------+
+I (40298) dl::Model: | /ssh1/conv7X7_2/conv7X7_2.2/LeakyRelu      | LeakyRelu        | 736us    |
+I (40308) dl::Model: +--------------------------------------------+------------------+----------+
+I (40318) dl::Model: | /BboxHead.1/conv1x1/Conv                   | Conv             | 593us    |
+I (40328) dl::Model: +--------------------------------------------+------------------+----------+
+I (40338) dl::Model: | /ClassHead.1/conv1x1/Conv                  | Conv             | 338us    |
+I (40348) dl::Model: +--------------------------------------------+------------------+----------+
+I (40348) dl::Model: | /LandmarkHead.1/conv1x1/Conv               | Conv             | 525us    |
+I (40358) dl::Model: +--------------------------------------------+------------------+----------+
+I (40368) dl::Model: | /ssh1/conv7x7_3/conv7x7_3.0/Conv           | Conv             | 1382us   |
+I (40378) dl::Model: +--------------------------------------------+------------------+----------+
+I (40388) dl::Model: | /BboxHead.1/Reshape                        | Reshape          | 7us      |
+I (40398) dl::Model: +--------------------------------------------+------------------+----------+
+I (40408) dl::Model: | /ClassHead.1/Reshape                       | Reshape          | 4us      |
+I (40408) dl::Model: +--------------------------------------------+------------------+----------+
+I (40418) dl::Model: | /LandmarkHead.1/Reshape                    | Reshape          | 4us      |
+I (40428) dl::Model: +--------------------------------------------+------------------+----------+
+I (40438) dl::Model: | /ssh1/Concat                               | Concat           | 2575us   |
+I (40448) dl::Model: +--------------------------------------------+------------------+----------+
+I (40458) dl::Model: | PPQ_Operation_10                           | RequantizeLinear | 54us     |
+I (40468) dl::Model: +--------------------------------------------+------------------+----------+
+I (40468) dl::Model: | /ssh1/Relu                                 | Relu             | 3289us   |
+I (40478) dl::Model: +--------------------------------------------+------------------+----------+
+I (40488) dl::Model: | /BboxHead.0/conv1x1/Conv                   | Conv             | 3080us   |
+I (40498) dl::Model: +--------------------------------------------+------------------+----------+
+I (40508) dl::Model: | /ClassHead.0/conv1x1/Conv                  | Conv             | 1943us   |
+I (40518) dl::Model: +--------------------------------------------+------------------+----------+
+I (40528) dl::Model: | /LandmarkHead.0/conv1x1/Conv               | Conv             | 2543us   |
+I (40528) dl::Model: +--------------------------------------------+------------------+----------+
+I (40538) dl::Model: | /BboxHead.0/Reshape                        | Reshape          | 7us      |
+I (40548) dl::Model: +--------------------------------------------+------------------+----------+
+I (40558) dl::Model: | /ClassHead.0/Reshape                       | Reshape          | 4us      |
+I (40568) dl::Model: +--------------------------------------------+------------------+----------+
+I (40578) dl::Model: | /LandmarkHead.0/Reshape                    | Reshape          | 3us      |
+I (40588) dl::Model: +--------------------------------------------+------------------+----------+
+I (40588) dl::Model: | /Concat                                    | Concat           | 344us    |
+I (40598) dl::Model: +--------------------------------------------+------------------+----------+
+I (40608) dl::Model: | /Concat_1                                  | Concat           | 107us    |
+I (40618) dl::Model: +--------------------------------------------+------------------+----------+
+I (40628) dl::Model: | /Concat_2                                  | Concat           | 830us    |
+I (40638) dl::Model: +--------------------------------------------+------------------+----------+
+I (40648) dl::Model: | /Softmax                                   | Softmax          | 1304us   |
+I (40648) dl::Model: +--------------------------------------------+------------------+----------+
+I (40658) dl::Model: | total                                      |                  | 682882us |
+I (40668) dl::Model: +--------------------------------------------+------------------+----------+
+
+I (40678) three_models: ==== PROFILE MobileFaceNet ====
+
+I (41018) dl::Model: model:main_graph, version:0
+I (41958) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (41958) dl::Model: |                                  module summary                                   |
+I (41968) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (41968) dl::Model: | name                                                | type             | latency  |
+I (41978) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (41988) dl::Model: | /features/features.0/features.0.0/Conv              | Conv             | 17945us  |
+I (41998) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42008) dl::Model: | /features/features.0/features.0.2/PRelu             | PRelu            | 6306us   |
+I (42018) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42028) dl::Model: | /features/features.1/features.1.0/Conv              | Conv             | 9730us   |
+I (42038) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42048) dl::Model: | /features/features.1/features.1.2/PRelu             | PRelu            | 5788us   |
+I (42058) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42068) dl::Model: | /features/features.2/block/block.0/block.0.0/Conv   | Conv             | 19806us  |
+I (42078) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42088) dl::Model: | /features/features.2/block/block.0/block.0.2/PRelu  | PRelu            | 11562us  |
+I (42098) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42108) dl::Model: | /features/features.2/block/block.1/block.1.0/Conv   | Conv             | 10400us  |
+I (42118) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42118) dl::Model: | /features/features.2/block/block.1/block.1.2/PRelu  | PRelu            | 2799us   |
+I (42128) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42138) dl::Model: | /features/features.2/block/block.2/block.2.0/Conv   | Conv             | 5008us   |
+I (42148) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42158) dl::Model: | /features/features.3/block/block.0/block.0.0/Conv   | Conv             | 4960us   |
+I (42168) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42178) dl::Model: | PPQ_Operation_1                                     | RequantizeLinear | 1355us   |
+I (42188) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42198) dl::Model: | /features/features.3/block/block.0/block.0.2/PRelu  | PRelu            | 2944us   |
+I (42208) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42218) dl::Model: | /features/features.3/block/block.1/block.1.0/Conv   | Conv             | 5283us   |
+I (42228) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42238) dl::Model: | /features/features.3/block/block.1/block.1.2/PRelu  | PRelu            | 2875us   |
+I (42248) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42258) dl::Model: | /features/features.3/block/block.2/block.2.0/Conv   | Conv             | 5012us   |
+I (42268) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42268) dl::Model: | /features/features.3/Add                            | Add              | 2281us   |
+I (42278) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42288) dl::Model: | /features/features.4/block/block.0/block.0.0/Conv   | Conv             | 5058us   |
+I (42298) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42308) dl::Model: | /features/features.4/block/block.0/block.0.2/PRelu  | PRelu            | 2864us   |
+I (42318) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42328) dl::Model: | /features/features.4/block/block.1/block.1.0/Conv   | Conv             | 5072us   |
+I (42338) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42348) dl::Model: | /features/features.4/block/block.1/block.1.2/PRelu  | PRelu            | 2872us   |
+I (42358) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42368) dl::Model: | /features/features.4/block/block.2/block.2.0/Conv   | Conv             | 5030us   |
+I (42378) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42388) dl::Model: | /features/features.4/Add                            | Add              | 2236us   |
+I (42398) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42408) dl::Model: | /features/features.5/block/block.0/block.0.0/Conv   | Conv             | 5038us   |
+I (42418) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42418) dl::Model: | /features/features.5/block/block.0/block.0.2/PRelu  | PRelu            | 2859us   |
+I (42428) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42438) dl::Model: | /features/features.5/block/block.1/block.1.0/Conv   | Conv             | 5066us   |
+I (42448) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42458) dl::Model: | /features/features.5/block/block.1/block.1.2/PRelu  | PRelu            | 2870us   |
+I (42468) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42478) dl::Model: | /features/features.5/block/block.2/block.2.0/Conv   | Conv             | 5033us   |
+I (42488) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42498) dl::Model: | /features/features.5/Add                            | Add              | 2229us   |
+I (42508) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42518) dl::Model: | /features/features.6/block/block.0/block.0.0/Conv   | Conv             | 5049us   |
+I (42528) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42538) dl::Model: | PPQ_Operation_2                                     | RequantizeLinear | 1314us   |
+I (42548) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42558) dl::Model: | /features/features.6/block/block.0/block.0.2/PRelu  | PRelu            | 2938us   |
+I (42568) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42568) dl::Model: | /features/features.6/block/block.1/block.1.0/Conv   | Conv             | 5081us   |
+I (42578) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42588) dl::Model: | /features/features.6/block/block.1/block.1.2/PRelu  | PRelu            | 2871us   |
+I (42598) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42608) dl::Model: | /features/features.6/block/block.2/block.2.0/Conv   | Conv             | 5024us   |
+I (42618) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42628) dl::Model: | /features/features.6/Add                            | Add              | 2243us   |
+I (42638) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42648) dl::Model: | /features/features.7/block/block.0/block.0.0/Conv   | Conv             | 11428us  |
+I (42658) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42668) dl::Model: | /features/features.7/block/block.0/block.0.2/PRelu  | PRelu            | 5722us   |
+I (42678) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42688) dl::Model: | /features/features.7/block/block.1/block.1.0/Conv   | Conv             | 5643us   |
+I (42698) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42708) dl::Model: | /features/features.7/block/block.1/block.1.2/PRelu  | PRelu            | 1344us   |
+I (42718) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42718) dl::Model: | /features/features.7/block/block.2/block.2.0/Conv   | Conv             | 20298us  |
+I (42728) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42738) dl::Model: | /features/features.8/block/block.0/block.0.0/Conv   | Conv             | 27371us  |
+I (42748) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42758) dl::Model: | PPQ_Operation_3                                     | RequantizeLinear | 526us    |
+I (42768) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42778) dl::Model: | /features/features.8/block/block.0/block.0.2/PRelu  | PRelu            | 1447us   |
+I (42788) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42798) dl::Model: | /features/features.8/block/block.1/block.1.0/Conv   | Conv             | 2802us   |
+I (42808) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42818) dl::Model: | /features/features.8/block/block.1/block.1.2/PRelu  | PRelu            | 1399us   |
+I (42828) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42838) dl::Model: | /features/features.8/block/block.2/block.2.0/Conv   | Conv             | 20434us  |
+I (42848) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42858) dl::Model: | /features/features.8/Add                            | Add              | 1016us   |
+I (42868) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42868) dl::Model: | /features/features.9/block/block.0/block.0.0/Conv   | Conv             | 27594us  |
+I (42878) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42888) dl::Model: | /features/features.9/block/block.0/block.0.2/PRelu  | PRelu            | 1303us   |
+I (42898) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42908) dl::Model: | /features/features.9/block/block.1/block.1.0/Conv   | Conv             | 2776us   |
+I (42918) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42928) dl::Model: | /features/features.9/block/block.1/block.1.2/PRelu  | PRelu            | 1395us   |
+I (42938) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42948) dl::Model: | /features/features.9/block/block.2/block.2.0/Conv   | Conv             | 20848us  |
+I (42958) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42968) dl::Model: | /features/features.9/Add                            | Add              | 1006us   |
+I (42978) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (42988) dl::Model: | /features/features.10/block/block.0/block.0.0/Conv  | Conv             | 26125us  |
+I (42998) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43008) dl::Model: | /features/features.10/block/block.0/block.0.2/PRelu | PRelu            | 1301us   |
+I (43018) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43018) dl::Model: | /features/features.10/block/block.1/block.1.0/Conv  | Conv             | 2770us   |
+I (43028) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43038) dl::Model: | /features/features.10/block/block.1/block.1.2/PRelu | PRelu            | 1400us   |
+I (43048) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43058) dl::Model: | /features/features.10/block/block.2/block.2.0/Conv  | Conv             | 20265us  |
+I (43068) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43078) dl::Model: | /features/features.10/Add                           | Add              | 1005us   |
+I (43088) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43098) dl::Model: | /features/features.11/block/block.0/block.0.0/Conv  | Conv             | 27610us  |
+I (43108) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43118) dl::Model: | /features/features.11/block/block.0/block.0.2/PRelu | PRelu            | 1298us   |
+I (43128) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43138) dl::Model: | /features/features.11/block/block.1/block.1.0/Conv  | Conv             | 2778us   |
+I (43148) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43158) dl::Model: | /features/features.11/block/block.1/block.1.2/PRelu | PRelu            | 1398us   |
+I (43168) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43168) dl::Model: | /features/features.11/block/block.2/block.2.0/Conv  | Conv             | 20203us  |
+I (43178) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43188) dl::Model: | /features/features.11/Add                           | Add              | 1006us   |
+I (43198) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43208) dl::Model: | /features/features.12/block/block.0/block.0.0/Conv  | Conv             | 27159us  |
+I (43218) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43228) dl::Model: | /features/features.12/block/block.0/block.0.2/PRelu | PRelu            | 1301us   |
+I (43238) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43248) dl::Model: | /features/features.12/block/block.1/block.1.0/Conv  | Conv             | 2806us   |
+I (43258) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43268) dl::Model: | /features/features.12/block/block.1/block.1.2/PRelu | PRelu            | 1397us   |
+I (43278) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43288) dl::Model: | /features/features.12/block/block.2/block.2.0/Conv  | Conv             | 19721us  |
+I (43298) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43308) dl::Model: | /features/features.12/Add                           | Add              | 1006us   |
+I (43318) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43318) dl::Model: | /features/features.13/block/block.0/block.0.0/Conv  | Conv             | 27709us  |
+I (43328) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43338) dl::Model: | PPQ_Operation_4                                     | RequantizeLinear | 534us    |
+I (43348) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43358) dl::Model: | /features/features.13/block/block.0/block.0.2/PRelu | PRelu            | 1453us   |
+I (43368) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43378) dl::Model: | /features/features.13/block/block.1/block.1.0/Conv  | Conv             | 2825us   |
+I (43388) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43398) dl::Model: | /features/features.13/block/block.1/block.1.2/PRelu | PRelu            | 1390us   |
+I (43408) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43418) dl::Model: | /features/features.13/block/block.2/block.2.0/Conv  | Conv             | 20407us  |
+I (43428) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43438) dl::Model: | /features/features.13/Add                           | Add              | 1017us   |
+I (43448) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43458) dl::Model: | /features/features.14/block/block.0/block.0.0/Conv  | Conv             | 217919us |
+I (43468) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43468) dl::Model: | /features/features.14/block/block.0/block.0.2/PRelu | PRelu            | 2759us   |
+I (43478) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43488) dl::Model: | /features/features.14/block/block.1/block.1.0/Conv  | Conv             | 3237us   |
+I (43498) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43508) dl::Model: | /features/features.14/block/block.1/block.1.2/PRelu | PRelu            | 558us    |
+I (43518) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43528) dl::Model: | /features/features.14/block/block.2/block.2.0/Conv  | Conv             | 53426us  |
+I (43538) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43548) dl::Model: | /features/features.15/block/block.0/block.0.0/Conv  | Conv             | 7263us   |
+I (43558) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43568) dl::Model: | PPQ_Operation_5                                     | RequantizeLinear | 137us    |
+I (43578) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43588) dl::Model: | /features/features.15/block/block.0/block.0.2/PRelu | PRelu            | 319us    |
+I (43598) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43608) dl::Model: | /features/features.15/block/block.1/block.1.0/Conv  | Conv             | 427us    |
+I (43618) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43618) dl::Model: | /features/features.15/block/block.1/block.1.2/PRelu | PRelu            | 160us    |
+I (43628) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43638) dl::Model: | /features/features.15/block/block.2/block.2.0/Conv  | Conv             | 5512us   |
+I (43648) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43658) dl::Model: | /features/features.15/Add                           | Add              | 275us    |
+I (43668) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43678) dl::Model: | /features/features.16/block/block.0/block.0.0/Conv  | Conv             | 7312us   |
+I (43688) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43698) dl::Model: | PPQ_Operation_6                                     | RequantizeLinear | 151us    |
+I (43708) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43718) dl::Model: | /features/features.16/block/block.0/block.0.2/PRelu | PRelu            | 322us    |
+I (43728) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43738) dl::Model: | /features/features.16/block/block.1/block.1.0/Conv  | Conv             | 444us    |
+I (43748) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43758) dl::Model: | /features/features.16/block/block.1/block.1.2/PRelu | PRelu            | 157us    |
+I (43768) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43768) dl::Model: | /features/features.16/block/block.2/block.2.0/Conv  | Conv             | 5705us   |
+I (43778) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43788) dl::Model: | /features/features.16/Add                           | Add              | 275us    |
+I (43798) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43808) dl::Model: | /features/features.17/features.17.0/Conv            | Conv             | 54488us  |
+I (43818) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43828) dl::Model: | /features/features.17/features.17.2/PRelu           | PRelu            | 604us    |
+I (43838) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43848) dl::Model: | /gdconv/gdconv.0/Conv                               | Conv             | 1042us   |
+I (43858) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43868) dl::Model: | /proj/proj.0/Conv                                   | Conv             | 1159us   |
+I (43878) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43888) dl::Model: | PPQ_Operation_0                                     | Transpose        | 138us    |
+I (43898) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43908) dl::Model: | /Flatten                                            | Flatten          | 8us      |
+I (43918) dl::Model: +-----------------------------------------------------+------------------+----------+
+I (43918) dl::Model: | total                                               |                  | 918834us |
+I (43928) dl::Model: +-----------------------------------------------------+------------------+----------+
+
+I (43938) three_models: Xong.
+I (43948) main_task: Returned from app_main()
+

@@ -1,0 +1,97 @@
+﻿ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x8 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x1710
+load:0x403c8700,len:0xec0
+load:0x403cb700,len:0x31d4
+entry 0x403c8944
+I (25) boot: ESP-IDF 5.5.0 2nd stage bootloader
+I (25) boot: compile time Dec  5 2026 22:03:24
+I (25) boot: Multicore bootloader
+I (25) boot: chip revision: v0.2
+I (28) boot: efuse block revision: v1.4
+I (31) qio_mode: Enabling QIO for flash chip MXIC
+I (36) boot.esp32s3: Boot SPI Speed : 80MHz
+I (40) boot.esp32s3: SPI Mode       : QIO
+I (43) boot.esp32s3: SPI Flash Size : 16MB
+I (47) boot: Enabling RNG early entropy source...
+I (52) boot: Partition Table:
+I (54) boot: ## Label            Usage          Type ST Offset   Length
+I (61) boot:  0 nvs              WiFi data        01 02 00009000 00006000
+I (67) boot:  1 phy_init         RF data          01 01 0000f000 00001000
+I (74) boot:  2 factory          factory app      00 00 00010000 00100000
+I (80) boot: End of partition table
+I (84) esp_image: segment 0: paddr=00010020 vaddr=3c030020 size=113fch ( 70652) map
+I (101) esp_image: segment 1: paddr=00021424 vaddr=3fc94d00 size=05a30h ( 23088) load
+I (106) esp_image: segment 2: paddr=00026e5c vaddr=40374000 size=091bch ( 37308) load
+I (113) esp_image: segment 3: paddr=00030020 vaddr=42000020 size=2f500h (193792) map
+I (142) esp_image: segment 4: paddr=0005f528 vaddr=4037d1bc size=07a44h ( 31300) load
+I (149) esp_image: segment 5: paddr=00066f74 vaddr=600fe000 size=00020h (    32) load
+I (156) boot: Loaded app from partition at offset 0x10000
+I (156) boot: Disabling RNG early entropy source...
+I (168) octal_psram: vendor id    : 0x0d (AP)
+I (168) octal_psram: dev id       : 0x02 (generation 3)
+I (168) octal_psram: density      : 0x03 (64 Mbit)
+I (170) octal_psram: good-die     : 0x01 (Pass)
+I (174) octal_psram: Latency      : 0x01 (Fixed)
+I (179) octal_psram: VCC          : 0x01 (3V)
+I (183) octal_psram: SRF          : 0x01 (Fast Refresh)
+I (188) octal_psram: BurstType    : 0x01 (Hybrid Wrap)
+I (192) octal_psram: BurstLen     : 0x01 (32 Byte)
+I (197) octal_psram: Readlatency  : 0x02 (10 cycles@Fixed)
+I (202) octal_psram: DriveStrength: 0x00 (1/1)
+I (207) MSPI Timing: PSRAM timing tuning index: 5
+I (211) esp_psram: Found 8MB PSRAM device
+I (214) esp_psram: Speed: 80MHz
+I (217) cpu_start: Multicore app
+I (653) esp_psram: SPI SRAM memory test OK
+I (662) cpu_start: Pro cpu start user code
+I (662) cpu_start: cpu freq: 160000000 Hz
+I (662) app_init: Application information:
+I (662) app_init: Project name:     camera_probe
+I (666) app_init: App version:      1.0
+I (670) app_init: Compile time:     Dec  5 2026 21:59:34
+I (675) app_init: ELF file SHA256:  347d54d4d...
+I (679) app_init: ESP-IDF:          5.5.0
+I (683) efuse_init: Min chip rev:     v0.0
+I (687) efuse_init: Max chip rev:     v0.99 
+I (691) efuse_init: Chip rev:         v0.2
+I (694) heap_init: Initializing. RAM available for dynamic allocation:
+I (701) heap_init: At 3FC9B968 len 0004DDA8 (311 KiB): RAM
+I (706) heap_init: At 3FCE9710 len 00005724 (21 KiB): RAM
+I (711) heap_init: At 3FCF0000 len 00008000 (32 KiB): DRAM
+I (716) heap_init: At 600FE020 len 00001FC8 (7 KiB): RTCRAM
+I (722) esp_psram: Adding pool of 8192K of PSRAM memory to heap allocator
+I (729) spi_flash: detected chip: mxic
+I (731) spi_flash: flash io: qio
+I (735) sleep_gpio: Configure to isolate all GPIO pins in sleep state
+I (741) sleep_gpio: Enable automatic switching of GPIO sleep configuration
+I (748) main_task: Started on CPU0
+I (778) esp_psram: Reserving pool of 32K of internal memory for DMA/internal allocations
+I (778) main_task: Calling app_main()
+PROBE_START
+SCAN,freenove_eye_generic,xclk=on,sda=4,scl=5,found: 0x3c
+SCAN,xiao_s3_sense,xclk=on,sda=40,scl=39,found: none
+SCAN,firebeetle2_s3,xclk=on,sda=1,scl=2,found: none
+SCAN,lilygo_tcamera_s3,xclk=on,sda=5,scl=4,found: none
+I (2518) s3 ll_cam: DMA Channel=0
+I (2518) cam_hal: cam init ok
+I (2518) sccb-ng: pin_sda 4 pin_scl 5
+I (2528) sccb-ng: sccb_i2c_port=1
+I (2538) ov3640: Mismatch PID=0x3660
+I (2538) camera: Camera PID=0x3660 VER=0x00 MIDL=0x00 MIDH=0x00
+I (2538) camera: Detected OV3660 camera
+I (2538) camera: Detected camera at address=0x3c
+I (2848) cam_hal: PSRAM DMA mode disabled
+I (2848) s3 ll_cam: node_size: 3840, nodes_per_line: 1, lines_per_node: 6
+I (2848) s3 ll_cam: dma_half_buffer_min:  3840, dma_half_buffer: 15360, lines_per_half_buffer: 24, dma_buffer_size: 30720
+I (2858) cam_hal: buffer_size: 30720, half_buffer_size: 15360, node_buffer_size: 3840, node_cnt: 8, total_cnt: 10
+I (2868) cam_hal: Allocating 153600 Byte frame buffer in PSRAM
+I (2868) cam_hal: cam config ok
+I (2888) ov3660: Calculated VCO: 160000000 Hz, PLLCLK: 80000000 Hz, SYSCLK: 20000000 Hz, PCLK: 10000000 Hz
+PROBE,freenove_eye_generic,OK,PID=0x3660,MIDH=0x00,MIDL=0x00
+PROBE,freenove_eye_generic,FRAME,320x240,len=153600,fmt=0
+PROBE_DONE
+

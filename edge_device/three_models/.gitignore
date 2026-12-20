@@ -1,0 +1,6 @@
+.pio/
+managed_components/
+sdkconfig.esp32s3
+data/
+*.log
+dependencies.lock

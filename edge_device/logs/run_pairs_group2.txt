@@ -1,0 +1,57 @@
+﻿
+========================= [SUCCESS] Took 29.12 seconds =========================
+lo 9: 120 anh
+======================== [SUCCESS] Took 134.69 seconds ========================
+lo 9: 120 embedding; xong
+lo 10: 120 anh
+======================== [SUCCESS] Took 135.78 seconds ========================
+lo 10: 120 embedding; xong
+lo 11: 120 anh
+======================== [SUCCESS] Took 136.77 seconds ========================
+lo 11: 120 embedding; xong
+lo 12: 120 anh
+======================== [SUCCESS] Took 137.20 seconds ========================
+lo 12: 120 embedding; xong
+lo 13: 120 anh
+======================== [SUCCESS] Took 136.18 seconds ========================
+lo 13: 120 embedding; xong
+lo 14: 120 anh
+======================== [SUCCESS] Took 135.79 seconds ========================
+lo 14: 120 embedding; xong
+lo 15: 120 anh
+======================== [SUCCESS] Took 135.06 seconds ========================
+lo 15: 120 embedding; xong
+lo 16: 120 anh
+======================== [SUCCESS] Took 136.24 seconds ========================
+lo 16: 120 embedding; xong
+lo 17: 120 anh
+======================== [SUCCESS] Took 135.11 seconds ========================
+lo 17: 120 embedding; xong
+lo 18: 120 anh
+======================== [SUCCESS] Took 135.84 seconds ========================
+lo 18: 120 embedding; xong
+lo 19: 120 anh
+======================== [SUCCESS] Took 136.54 seconds ========================
+lo 19: 120 embedding; xong
+lo 20: 120 anh
+======================== [SUCCESS] Took 135.26 seconds ========================
+lo 20: 120 embedding; xong
+lo 21: 120 anh
+======================== [SUCCESS] Took 135.01 seconds ========================
+lo 21: 120 embedding; xong
+lo 22: 120 anh
+======================== [SUCCESS] Took 133.84 seconds ========================
+lo 22: 120 embedding; xong
+lo 23: 120 anh
+======================== [SUCCESS] Took 136.19 seconds ========================
+lo 23: 120 embedding; xong
+lo 24: 120 anh
+======================== [SUCCESS] Took 135.70 seconds ========================
+lo 24: 120 embedding; xong
+lo 25: 120 anh
+======================== [SUCCESS] Took 136.69 seconds ========================
+lo 25: 120 embedding; xong
+lo 26: 120 anh
+======================== [SUCCESS] Took 133.86 seconds ========================
+lo 26: 120 embedding; xong
+lo 27: 120 anh

@@ -1,0 +1,66 @@
+{
+ "RetinaFace224": {
+  "Conv": {
+   "ms": 576.067,
+   "n": 56
+  },
+  "LeakyRelu": {
+   "ms": 91.622,
+   "n": 38
+  },
+  "Resize": {
+   "ms": 1.863,
+   "n": 2
+  },
+  "Add": {
+   "ms": 2.784,
+   "n": 2
+  },
+  "Concat": {
+   "ms": 4.668,
+   "n": 6
+  },
+  "Relu": {
+   "ms": 4.334,
+   "n": 3
+  },
+  "Reshape": {
+   "ms": 0.047,
+   "n": 9
+  },
+  "RequantizeLinear": {
+   "ms": 0.193,
+   "n": 3
+  },
+  "Softmax": {
+   "ms": 1.304,
+   "n": 1
+  }
+ },
+ "MobileFaceNet": {
+  "Conv": {
+   "ms": 821.101,
+   "n": 50
+  },
+  "PRelu": {
+   "ms": 77.975,
+   "n": 33
+  },
+  "RequantizeLinear": {
+   "ms": 4.017,
+   "n": 6
+  },
+  "Add": {
+   "ms": 15.595,
+   "n": 12
+  },
+  "Transpose": {
+   "ms": 0.138,
+   "n": 1
+  },
+  "Flatten": {
+   "ms": 0.008,
+   "n": 1
+  }
+ }
+}

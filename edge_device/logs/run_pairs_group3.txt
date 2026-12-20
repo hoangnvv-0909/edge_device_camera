@@ -1,0 +1,63 @@
+﻿lo 27: 120 anh
+
+======================== [SUCCESS] Took 136.85 seconds ========================
+lo 27: 120 embedding; xong
+lo 28: 120 anh
+======================== [SUCCESS] Took 135.39 seconds ========================
+lo 28: 120 embedding; xong
+lo 29: 120 anh
+======================== [SUCCESS] Took 134.56 seconds ========================
+lo 29: 120 embedding; xong
+lo 30: 120 anh
+======================== [SUCCESS] Took 133.79 seconds ========================
+lo 30: 120 embedding; xong
+lo 31: 120 anh
+======================== [SUCCESS] Took 128.76 seconds ========================
+lo 31: 120 embedding; xong
+lo 32: 120 anh
+======================== [SUCCESS] Took 131.04 seconds ========================
+lo 32: 120 embedding; xong
+lo 33: 120 anh
+======================== [SUCCESS] Took 134.48 seconds ========================
+lo 33: 120 embedding; xong
+lo 34: 120 anh
+======================== [SUCCESS] Took 131.26 seconds ========================
+lo 34: 120 embedding; xong
+lo 35: 120 anh
+pio : *** [uploadfs] Error 2
+At D:\Thesis\PC_finalize_20261031\PC_finalize\edge_device\pair_test\run_pairs.ps1:10 char:3
++   pio run -t uploadfs --upload-port $Port | Select-String 'SUCCESS|FA ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (*** [uploadfs] Error 2:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+======================== [FAILED] Took 21800.14 seconds ========================
+lo 35: 0 embedding; KHONG THAY PAIR_DONE
+lo 36: 120 anh
+======================== [SUCCESS] Took 136.50 seconds ========================
+lo 36: 120 embedding; xong
+lo 37: 120 anh
+======================== [SUCCESS] Took 133.63 seconds ========================
+lo 37: 120 embedding; xong
+lo 38: 120 anh
+======================== [SUCCESS] Took 135.82 seconds ========================
+lo 38: 120 embedding; xong
+lo 39: 120 anh
+======================== [SUCCESS] Took 134.48 seconds ========================
+lo 39: 120 embedding; xong
+lo 40: 120 anh
+======================== [SUCCESS] Took 135.56 seconds ========================
+lo 40: 120 embedding; xong
+lo 41: 120 anh
+======================== [SUCCESS] Took 134.11 seconds ========================
+lo 41: 120 embedding; xong
+lo 42: 120 anh
+======================== [SUCCESS] Took 134.53 seconds ========================
+lo 42: 120 embedding; xong
+lo 43: 120 anh
+======================== [SUCCESS] Took 136.51 seconds ========================
+lo 43: 120 embedding; xong
+lo 44: 120 anh
+======================== [SUCCESS] Took 136.26 seconds ========================
+lo 44: 120 embedding; xong
+lo 45: 120 anh

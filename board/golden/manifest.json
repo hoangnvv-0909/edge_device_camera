@@ -1,0 +1,618 @@
+{
+ "note": "INT8 reference = re-quantised simulation, not bit-identical to the shipped files; see make_golden.py",
+ "layout": "all tensors NHWC row-major, float32 files little endian, int8 files raw",
+ "models": {
+  "retinaface": {
+   "file": "retinaface_mnet025_224_int8.espdl",
+   "interface": {
+    "sha256": "cd9d3ae7deb7b199b0e8bf707c3aa5f1d4bf05d50aa394412547f3e700a6bee0",
+    "inputs": [
+     {
+      "name": "input0",
+      "shape": [
+       1,
+       224,
+       224,
+       3
+      ],
+      "dtype": "INT8",
+      "exponent": 0
+     }
+    ],
+    "outputs": [
+     {
+      "name": "output0",
+      "shape": [
+       1,
+       2058,
+       4
+      ],
+      "dtype": "INT8",
+      "exponent": -4
+     },
+     {
+      "name": "592",
+      "shape": [
+       1,
+       2058,
+       10
+      ],
+      "dtype": "INT8",
+      "exponent": -3
+     },
+     {
+      "name": "593",
+      "shape": [
+       1,
+       2058,
+       2
+      ],
+      "dtype": "FLOAT",
+      "exponent": 0
+     }
+    ]
+   },
+   "input_preprocess": "BGR, minus (104,117,123), letterbox centre gray-114 canvas 224; q = floor(x * 2^-exp + 0.5)",
+   "output_order_note": "chip order is output0 (loc, int8), 592 (landmarks, int8), 593 (conf, FLOAT32 softmax); pass loc, conf, lms to rf_decode",
+   "cases": [
+    {
+     "source": "059362.jpg",
+     "dir": "retinaface/case0",
+     "files": {
+      "input_int8": "input_int8.bin",
+      "sim_output0_loc": "sim_output0_loc.bin",
+      "sim_592_landmarks": "sim_592_landmarks.bin",
+      "sim_593_conf": "sim_593_conf.bin",
+      "fp32_output0_loc": "fp32_output0_loc.bin",
+      "fp32_592_landmarks": "fp32_592_landmarks.bin",
+      "fp32_593_conf": "fp32_593_conf.bin"
+     },
+     "quantised_input_reproduces_simulator": true,
+     "cosine_sim_vs_fp32": {
+      "loc": 0.97112,
+      "landmarks": 0.97636,
+      "conf": 0.9999
+     },
+     "detections_top3_xyxy_score_kps_in_224_canvas": {
+      "int8_sim": [
+       [
+        65.85199737548828,
+        65.51899719238281,
+        169.34800720214844,
+        200.08099365234375,
+        1.0,
+        99.19999694824219,
+        115.19999694824219,
+        145.60000610351562,
+        123.19999694824219,
+        120.0,
+        150.39999389648438,
+        97.5999984741211,
+        168.0,
+        131.1999969482422,
+        174.39999389648438
+       ]
+      ],
+      "fp32": [
+       [
+        59.27299880981445,
+        61.66699981689453,
+        169.9149932861328,
+        201.10400390625,
+        1.0,
+        96.11100006103516,
+        115.79900360107422,
+        143.5449981689453,
+        121.52899932861328,
+        118.58200073242188,
+        149.33200073242188,
+        95.57499694824219,
+        168.46600341796875,
+        130.29600524902344,
+        173.2989959716797
+       ]
+      ]
+     }
+    },
+    {
+     "source": "065058.jpg",
+     "dir": "retinaface/case1",
+     "files": {
+      "input_int8": "input_int8.bin",
+      "sim_output0_loc": "sim_output0_loc.bin",
+      "sim_592_landmarks": "sim_592_landmarks.bin",
+      "sim_593_conf": "sim_593_conf.bin",
+      "fp32_output0_loc": "fp32_output0_loc.bin",
+      "fp32_592_landmarks": "fp32_592_landmarks.bin",
+      "fp32_593_conf": "fp32_593_conf.bin"
+     },
+     "quantised_input_reproduces_simulator": true,
+     "cosine_sim_vs_fp32": {
+      "loc": 0.94068,
+      "landmarks": 0.94411,
+      "conf": 0.99983
+     },
+     "detections_top3_xyxy_score_kps_in_224_canvas": {
+      "int8_sim": [
+       [
+        102.97699737548828,
+        48.819000244140625,
+        140.6230010986328,
+        98.38099670410156,
+        0.9879999756813049,
+        114.80000305175781,
+        69.19999694824219,
+        132.0,
+        68.80000305175781,
+        124.4000015258789,
+        78.80000305175781,
+        116.4000015258789,
+        86.4000015258789,
+        130.8000030517578,
+        86.4000015258789
+       ]
+      ],
+      "fp32": [
+       [
+        103.40599822998047,
+        49.06100082397461,
+        141.8939971923828,
+        99.98500061035156,
+        0.996999979019165,
+        116.52999877929688,
+        68.5009994506836,
+        133.5570068359375,
+        70.2969970703125,
+        124.83300018310547,
+        79.4229965209961,
+        114.97100067138672,
+        85.50199890136719,
+        129.92599487304688,
+        86.99299621582031
+       ]
+      ]
+     }
+    },
+    {
+     "source": "192990.jpg",
+     "dir": "retinaface/case2",
+     "files": {
+      "input_int8": "input_int8.bin",
+      "sim_output0_loc": "sim_output0_loc.bin",
+      "sim_592_landmarks": "sim_592_landmarks.bin",
+      "sim_593_conf": "sim_593_conf.bin",
+      "fp32_output0_loc": "fp32_output0_loc.bin",
+      "fp32_592_landmarks": "fp32_592_landmarks.bin",
+      "fp32_593_conf": "fp32_593_conf.bin"
+     },
+     "quantised_input_reproduces_simulator": true,
+     "cosine_sim_vs_fp32": {
+      "loc": 0.95031,
+      "landmarks": 0.95461,
+      "conf": 0.99991
+     },
+     "detections_top3_xyxy_score_kps_in_224_canvas": {
+      "int8_sim": [
+       [
+        75.83499908447266,
+        42.06100082397461,
+        146.56500244140625,
+        138.73899841308594,
+        0.9959999918937683,
+        97.5999984741211,
+        78.4000015258789,
+        129.60000610351562,
+        79.19999694824219,
+        114.4000015258789,
+        99.19999694824219,
+        99.19999694824219,
+        112.0,
+        126.4000015258789,
+        112.80000305175781
+       ]
+      ],
+      "fp32": [
+       [
+        75.22000122070312,
+        43.400001525878906,
+        147.73800659179688,
+        138.3260040283203,
+        0.9980000257492065,
+        96.36299896240234,
+        78.1259994506836,
+        130.74600219726562,
+        79.61499786376953,
+        113.9020004272461,
+        99.33999633789062,
+        97.05699920654297,
+        111.64199829101562,
+        127.51200103759766,
+        112.7750015258789
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  "mobilefacenet": {
+   "file": "mobilefacenet_webface4m_int8.espdl",
+   "interface": {
+    "sha256": "7c747fbd866fc3f117c01a095632ae09d41e39dc79ae3cebdb546726d8d13f5c",
+    "inputs": [
+     {
+      "name": "input",
+      "shape": [
+       1,
+       112,
+       112,
+       3
+      ],
+      "dtype": "INT8",
+      "exponent": -7
+     }
+    ],
+    "outputs": [
+     {
+      "name": "embedding",
+      "shape": [
+       1,
+       128
+      ],
+      "dtype": "INT8",
+      "exponent": -8
+     }
+    ]
+   },
+   "input_preprocess": "RGB 112x112 aligned face, x = (v - 127.5) / 128, exponent -7, so q = min(v - 127, 127) (ties up; v = 255 saturates)",
+   "output": "embedding int8 exponent -8: float = q * 2^-8; compare the unit-normalised vectors",
+   "sim_embedding_cosine_between_cases": {
+    "case0_vs_case1": 0.12874,
+    "case0_vs_case2": 0.11373
+   },
+   "cases": [
+    {
+     "source": "recognition/aligned/003987/052664.jpg",
+     "dir": "mobilefacenet/case0",
+     "files": {
+      "input_int8": "input_int8.bin",
+      "sim_embedding": "sim_embedding.bin",
+      "fp32_embedding": "fp32_embedding.bin"
+     },
+     "quantised_input_reproduces_simulator": true,
+     "cosine_sim_vs_fp32": 0.89071,
+     "q_equals_clip_pixel_minus_127": true
+    },
+    {
+     "source": "recognition/aligned/002713/156735.jpg",
+     "dir": "mobilefacenet/case1",
+     "files": {
+      "input_int8": "input_int8.bin",
+      "sim_embedding": "sim_embedding.bin",
+      "fp32_embedding": "fp32_embedding.bin"
+     },
+     "quantised_input_reproduces_simulator": true,
+     "cosine_sim_vs_fp32": 0.89857,
+     "q_equals_clip_pixel_minus_127": true
+    },
+    {
+     "source": "recognition/aligned/002012/010925.jpg",
+     "dir": "mobilefacenet/case2",
+     "files": {
+      "input_int8": "input_int8.bin",
+      "sim_embedding": "sim_embedding.bin",
+      "fp32_embedding": "fp32_embedding.bin"
+     },
+     "quantised_input_reproduces_simulator": true,
+     "cosine_sim_vs_fp32": 0.81961,
+     "q_equals_clip_pixel_minus_127": true
+    }
+   ],
+   "caveat": "simulation uses substitute calibration images, so agreement with the chip is expected to be looser than for the other two models"
+  },
+  "pico": {
+   "file": "espdet_pico_224_phone_head_int8.espdl",
+   "interface": {
+    "sha256": "8a31d869c5be9ff52bfd7e4d45c1f43a90c39396788b8eadf3dce26d8f1a40df",
+    "inputs": [
+     {
+      "name": "images",
+      "shape": [
+       1,
+       224,
+       224,
+       3
+      ],
+      "dtype": "INT8",
+      "exponent": -7
+     }
+    ],
+    "outputs": [
+     {
+      "name": "score2",
+      "shape": [
+       1,
+       7,
+       7,
+       2
+      ],
+      "dtype": "INT8",
+      "exponent": 0
+     },
+     {
+      "name": "box2",
+      "shape": [
+       1,
+       7,
+       7,
+       4
+      ],
+      "dtype": "INT8",
+      "exponent": -6
+     },
+     {
+      "name": "box0",
+      "shape": [
+       1,
+       28,
+       28,
+       4
+      ],
+      "dtype": "INT8",
+      "exponent": -4
+     },
+     {
+      "name": "score1",
+      "shape": [
+       1,
+       14,
+       14,
+       2
+      ],
+      "dtype": "INT8",
+      "exponent": -1
+     },
+     {
+      "name": "score0",
+      "shape": [
+       1,
+       28,
+       28,
+       2
+      ],
+      "dtype": "INT8",
+      "exponent": -1
+     },
+     {
+      "name": "box1",
+      "shape": [
+       1,
+       14,
+       14,
+       4
+      ],
+      "dtype": "INT8",
+      "exponent": -2
+     }
+    ]
+   },
+   "input_preprocess": "RGB, letterbox 224 centre, v/255, exponent -7; q = floor(x * 2^7 + 0.5)",
+   "output_note": "six int8 outputs, each float = q * 2^exponent of that tensor; scores are logits (sigmoid applied in pico_decode); exponents per output are in the interface",
+   "cases": [
+    {
+     "source": "0dUGiKvtSOqh37XBNg9HsVewY8mulDJ6_f0.jpg",
+     "dir": "pico/case0",
+     "files": {
+      "input_int8": "input_int8.bin",
+      "sim_box0": "sim_box0.bin",
+      "sim_score0": "sim_score0.bin",
+      "sim_box1": "sim_box1.bin",
+      "sim_score1": "sim_score1.bin",
+      "sim_box2": "sim_box2.bin",
+      "sim_score2": "sim_score2.bin",
+      "fp32_box0": "fp32_box0.bin",
+      "fp32_score0": "fp32_score0.bin",
+      "fp32_box1": "fp32_box1.bin",
+      "fp32_score1": "fp32_score1.bin",
+      "fp32_box2": "fp32_box2.bin",
+      "fp32_score2": "fp32_score2.bin"
+     },
+     "quantised_input_reproduces_simulator": true,
+     "cosine_sim_vs_fp32": {
+      "box0": 0.99536,
+      "score0": 0.9946,
+      "box1": 0.81313,
+      "score1": 0.98527,
+      "box2": 0.99999,
+      "score2": 0.99957
+     },
+     "detections_conf0.25_xyxy_score_cls_in_224_input": {
+      "int8_sim": [
+       [
+        64.0,
+        20.0,
+        132.0,
+        112.0,
+        0.881,
+        1.0
+       ],
+       [
+        89.5,
+        166.0,
+        123.5,
+        191.0,
+        0.622,
+        0.0
+       ]
+      ],
+      "fp32": [
+       [
+        65.867,
+        18.235,
+        130.756,
+        112.012,
+        0.845,
+        1.0
+       ],
+       [
+        89.983,
+        166.284,
+        123.748,
+        190.466,
+        0.693,
+        0.0
+       ]
+      ]
+     }
+    },
+    {
+     "source": "AYUNJfShQ3OPpbycdEl0nKZroeDHBIFC_f0.jpg",
+     "dir": "pico/case1",
+     "files": {
+      "input_int8": "input_int8.bin",
+      "sim_box0": "sim_box0.bin",
+      "sim_score0": "sim_score0.bin",
+      "sim_box1": "sim_box1.bin",
+      "sim_score1": "sim_score1.bin",
+      "sim_box2": "sim_box2.bin",
+      "sim_score2": "sim_score2.bin",
+      "fp32_box0": "fp32_box0.bin",
+      "fp32_score0": "fp32_score0.bin",
+      "fp32_box1": "fp32_box1.bin",
+      "fp32_score1": "fp32_score1.bin",
+      "fp32_box2": "fp32_box2.bin",
+      "fp32_score2": "fp32_score2.bin"
+     },
+     "quantised_input_reproduces_simulator": true,
+     "cosine_sim_vs_fp32": {
+      "box0": 0.99648,
+      "score0": 0.99591,
+      "box1": 0.91778,
+      "score1": 0.99673,
+      "box2": 1.0,
+      "score2": 0.99979
+     },
+     "detections_conf0.25_xyxy_score_cls_in_224_input": {
+      "int8_sim": [
+       [
+        88.0,
+        126.5,
+        121.0,
+        150.0,
+        0.622,
+        0.0
+       ],
+       [
+        194.0,
+        1.0,
+        217.0,
+        56.5,
+        0.622,
+        1.0
+       ],
+       [
+        64.0,
+        12.0,
+        152.0,
+        104.0,
+        0.378,
+        1.0
+       ],
+       [
+        80.0,
+        20.0,
+        136.0,
+        100.0,
+        0.378,
+        1.0
+       ]
+      ],
+      "fp32": [
+       [
+        88.458,
+        127.328,
+        120.938,
+        149.973,
+        0.667,
+        0.0
+       ],
+       [
+        191.174,
+        0.003,
+        217.144,
+        56.843,
+        0.642,
+        1.0
+       ],
+       [
+        81.576,
+        24.135,
+        133.893,
+        100.867,
+        0.375,
+        1.0
+       ],
+       [
+        64.659,
+        12.068,
+        151.229,
+        102.814,
+        0.324,
+        1.0
+       ]
+      ]
+     }
+    },
+    {
+     "source": "HQXCxjoOBpJiTZYEa2GkmenlPysL0Dwu_f0.jpg",
+     "dir": "pico/case2",
+     "files": {
+      "input_int8": "input_int8.bin",
+      "sim_box0": "sim_box0.bin",
+      "sim_score0": "sim_score0.bin",
+      "sim_box1": "sim_box1.bin",
+      "sim_score1": "sim_score1.bin",
+      "sim_box2": "sim_box2.bin",
+      "sim_score2": "sim_score2.bin",
+      "fp32_box0": "fp32_box0.bin",
+      "fp32_score0": "fp32_score0.bin",
+      "fp32_box1": "fp32_box1.bin",
+      "fp32_score1": "fp32_score1.bin",
+      "fp32_box2": "fp32_box2.bin",
+      "fp32_score2": "fp32_score2.bin"
+     },
+     "quantised_input_reproduces_simulator": true,
+     "cosine_sim_vs_fp32": {
+      "box0": 0.99475,
+      "score0": 0.99615,
+      "box1": 0.79787,
+      "score1": 0.99209,
+      "box2": 0.99999,
+      "score2": 0.99583
+     },
+     "detections_conf0.25_xyxy_score_cls_in_224_input": {
+      "int8_sim": [
+       [
+        72.0,
+        4.0,
+        136.0,
+        92.0,
+        0.818,
+        1.0
+       ]
+      ],
+      "fp32": [
+       [
+        72.478,
+        7.095,
+        132.959,
+        93.975,
+        0.802,
+        1.0
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ }
+}
