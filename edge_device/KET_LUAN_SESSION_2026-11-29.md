@@ -176,3 +176,24 @@ Board không cắm lúc làm việc (máy không thấy cổng serial nào, khô
 - **Chế độ chuỗi trong `three_models` đã chạy trên chip** và cho kết quả đúng (mục 10 chỉ mới build). Log: `logs/three_models_chain0_cache64.log`, `logs/three_models_case1_cache64.log`.
 
 Việc tiếp: áp cùng cấu hình cho `pair_test` (và `chain_test`) rồi chạy 6000 cặp; với 0,29 s mỗi ảnh, phần chip chỉ khoảng 45 phút, phần lớn thời gian còn lại là nạp SPIFFS.
+
+## 12. Cập nhật 19 đến 20/12/2026: camera thật và 6000 cặp
+
+**6000 cặp trên chip** (CelebA use-case, 3000 cùng người và 3000 khác người, 9256 ảnh, 78 lô, đủ embedding). Kết quả: `results/pair_test/summary_6000pairs.json`, `threshold_table_6000pairs.json`.
+
+| | Chip INT8 | FP32 |
+|---|---|---|
+| Độ chính xác (10 phần) | **95,2%** ± 0,9 | 96,4% ± 0,8 |
+| EER | 4,7% | 4,1% |
+| TAR tại FAR 1% | **89,9%** (ngưỡng 0,404) | 93,6% (ngưỡng 0,277) |
+| TAR tại FAR 0,1% | 77,3% (ngưỡng 0,482) | 89,0% (ngưỡng 0,345) |
+| Cosine TB khác người | 0,150 | 0,018 |
+
+- INT8 mất 1,1 điểm độ chính xác, 3,7 điểm TAR tại FAR 1%, và 11,8 điểm TAR tại FAR 0,1%. Số 250 cặp trước đây (96,8% so với 97,2%) lạc quan do mẫu nhỏ.
+- Ngưỡng 0,34 (firmware camera) cho FAR 4,0%, FRR 5,6%; ngưỡng 0,40 cho FAR 1,1%, FRR 9,7%.
+
+**Camera thật** (`camera_test/`, hướng 2: đăng ký và so khớp trên chip):
+- Ngày 05/12 không thấy cảm biến vì chưa lắp camera. Bảng chân Freenove/ESP32-S3-EYE đúng; OV3660 ở I2C 0x3C, PID 0x3660.
+- Màu và chiều ảnh đúng ngay (RGB565 byte cao trước, vflip bật). Cả vòng 0,67 s/khung (tiền xử lý 53 ms, RetinaFace 302, căn mặt 14, MobileFaceNet 304). SRAM trống 22 đến 24 KB (camera lấy 37 KB DMA), không rò qua 1400 khung.
+- Đăng ký 1 người (cos_min giữa mẫu 0,93), 133/134 khung nhận đúng, cosine TB 0,76. **Chưa thử người lạ.**
+- Repo tái hiện: https://github.com/hoangnvv-0909/edge_device_camera (đang Public).

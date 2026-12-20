@@ -1,0 +1,48 @@
+{
+ "n_pairs": 6000,
+ "pairs_missing_embeddings": 0,
+ "n_images": 9256,
+ "chip_int8": {
+  "acc": 0.9523,
+  "std": 0.0089,
+  "mean_cosine_threshold": 0.3345,
+  "eer": 0.0473,
+  "n_pairs": 6000,
+  "n_same": 3000,
+  "tar_at_far_0.01": 0.8993,
+  "threshold_at_far_0.01": 0.4037,
+  "tar_at_far_0.001": 0.7727,
+  "threshold_at_far_0.001": 0.4823,
+  "genuine_cosine_mean": 0.5755,
+  "impostor_cosine_mean": 0.1496,
+  "acc_binomial_se": 0.0028
+ },
+ "fp32": {
+  "acc": 0.9635,
+  "std": 0.0082,
+  "mean_cosine_threshold": 0.249,
+  "eer": 0.041,
+  "n_pairs": 6000,
+  "n_same": 3000,
+  "tar_at_far_0.01": 0.9357,
+  "threshold_at_far_0.01": 0.2769,
+  "tar_at_far_0.001": 0.8903,
+  "threshold_at_far_0.001": 0.3447,
+  "genuine_cosine_mean": 0.5432,
+  "impostor_cosine_mean": 0.0184,
+  "acc_binomial_se": 0.0024
+ },
+ "acc_at_ref_threshold_0.3529": {
+  "chip": 0.9515,
+  "fp32": 0.9412
+ },
+ "chip_vs_fp32_embedding_cosine": {
+  "median": 0.8479,
+  "p10": 0.7894,
+  "min": 0.6372
+ },
+ "pair_cosine_chip_minus_fp32": {
+  "median": 0.074,
+  "std": 0.0823
+ }
+}

@@ -11,7 +11,9 @@ Nhận diện khuôn mặt chạy trên **ESP32-S3 N16R8** (16 MB flash, 8 MB PS
 | Căn mặt bằng C so với Python | khớp bit 32/32 ảnh | `results/chain_test/` |
 | Letterbox bằng C so với cv2 | khớp bit (30 ảnh × 3 kích thước) | `edge_device/camera_test/README.md` |
 | Xác minh 250 cặp đã căn | chip 96,8%, FP32 97,2% | `results/pair_test/summary.json` |
-| Xác minh 6000 cặp | đang đo; log từng lô trong `edge_device/pair_test/logs/` | `edge_device/pair_test/analyze_pairs.py` |
+| Xác minh 6000 cặp (CelebA, 3000/3000) | chip 95,2% ± 0,9, FP32 96,4% ± 0,8; TAR tại FAR 1%: chip 89,9%, FP32 93,6% | `results/pair_test/summary_6000pairs.json` |
+| Ngưỡng trên chip | 0,34: FAR 4,0%, FRR 5,6%; 0,40: FAR 1,1%, FRR 9,7% | `results/pair_test/threshold_table_6000pairs.json` |
+| Nhận diện bằng camera (1 người đăng ký) | 133/134 khung đúng, cosine TB 0,76; chưa thử người lạ | `edge_device/camera_test/logs/enroll3.log` |
 
 ## Cấu trúc
 
